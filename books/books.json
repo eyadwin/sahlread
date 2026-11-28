@@ -1,0 +1,5 @@
+{
+  "books": [
+    { "book_id": "sample", "file": "sample.json" }
+  ]
+}

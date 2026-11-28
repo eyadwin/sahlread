@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "book_id": "sample",
+  "title": "سارة والبذرة",
+  "language": "ar",
+  "direction": "rtl",
+  "age_range": "7-12",
+  "reading_level": "easy-read",
+  "description": "كتاب تجريبي لاختبار الموقع. ليس القصة النهائية.",
+  "original_title": "سارة والبذرة",
+  "cover": "images/sample/cover.svg",
+  "copyright": {
+    "permission_confirmed": true,
+    "source": "Test text written by the SahlRead team",
+    "license": "CC BY 4.0",
+    "author": "SahlRead team",
+    "illustrator": "Placeholder",
+    "source_url": ""
+  },
+  "story_map": {
+    "characters": [
+      { "name": "سارة", "description": "بنت صغيرة تحب الزراعة" },
+      { "name": "الجدة", "description": "جدة سارة، عندها حديقة" }
+    ],
+    "setting": "حديقة الجدة",
+    "events": [
+      "سارة تزرع بذرة في حديقة الجدة",
+      "سارة تسقي البذرة كل يوم",
+      "تنمو زهرة صغيرة"
+    ],
+    "objects": ["بذرة", "حفرة", "ماء", "زهرة"],
+    "relationships": ["الجدة هي جدة سارة"],
+    "key_message": "الصبر والعناية يساعدان الأشياء على النمو"
+  },
+  "pipeline": {
+    "rewrite_model": "hand-written sample",
+    "check_model": "hand-written sample",
+    "generated_at": "2026-11-28"
+  },
+  "approval_status": "partial",
+  "pages": [
+    {
+      "page_id": "p1",
+      "page_number": 1,
+      "original_text": "في صباحٍ مشمس، حملت سارة بذرةً صغيرة إلى حديقة جدّتها، وحفرت حفرةً في التراب الرطب ثم وضعت البذرة فيها.",
+      "easy_read_text": "الصباح مشمس. سارة تحمل بذرة صغيرة. سارة تذهب إلى حديقة الجدة. سارة تحفر حفرة. سارة تضع البذرة في الحفرة.",
+      "easy_read_tashkeel": "الصَّبَاحُ مُشْمِسٌ. سَارَةُ تَحْمِلُ بَذْرَةً صَغِيرَةً. سَارَةُ تَذْهَبُ إِلَى حَدِيقَةِ الجَدَّةِ. سَارَةُ تَحْفِرُ حُفْرَةً. سَارَةُ تَضَعُ البَذْرَةَ فِي الحُفْرَةِ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "hand-written sample"
+      },
+      "image": {
+        "src": "images/sample/p1.svg",
+        "alt": "سارة تضع بذرة في حفرة في الحديقة."
+      },
+      "symbols": [],
+      "teacher_review": {
+        "status": "approved",
+        "edited_text": null,
+        "comments": "",
+        "reviewed_at": "2026-11-28"
+      },
+      "questions": [
+        {
+          "question": "ماذا تضع سارة في الحفرة؟",
+          "options": ["بذرة", "كرة"],
+          "correct_answer": 0,
+          "feedback_correct": "أحسنت! سارة تضع بذرة.",
+          "feedback_incorrect": "حاول مرة أخرى. انظر إلى الصورة."
+        }
+      ]
+    },
+    {
+      "page_id": "p2",
+      "page_number": 2,
+      "original_text": "وفي كل صباح، كانت سارة تملأ إبريقها الصغير بالماء وتسقي البذرة بلطف، وتنتظر بصبرٍ أن تظهر.",
+      "easy_read_text": "سارة تسقي البذرة. سارة تحب الحديقة كثيرًا.",
+      "easy_read_tashkeel": "سَارَةُ تَسْقِي البَذْرَةَ. سَارَةُ تُحِبُّ الحَدِيقَةَ كَثِيرًا.",
+      "meaning_check": {
+        "status": "FLAGGED",
+        "attempts": 3,
+        "feedback": "Sample flag: 'every morning' and 'waits patiently' were removed; 'loves the garden a lot' was added.",
+        "model": "hand-written sample"
+      },
+      "image": {
+        "src": "images/sample/p2.svg",
+        "alt": "سارة تسقي التراب بإبريق صغير."
+      },
+      "symbols": [],
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "comments": "",
+        "reviewed_at": null
+      },
+      "questions": [
+        {
+          "question": "ماذا تفعل سارة كل صباح؟",
+          "options": ["تسقي البذرة", "تنام"],
+          "correct_answer": 0,
+          "feedback_correct": "رائع! سارة تسقي البذرة.",
+          "feedback_incorrect": "حاول مرة أخرى."
+        }
+      ]
+    },
+    {
+      "page_id": "p3",
+      "page_number": 3,
+      "original_text": "وبعد أيامٍ قليلة، ظهرت ورقةٌ خضراء صغيرة، ثم تفتّحت زهرةٌ حمراء، فضحكت سارة وركضت لتخبر جدّتها.",
+      "easy_read_text": "تظهر زهرة. سارة سعيدة.",
+      "easy_read_tashkeel": "تَظْهَرُ زَهْرَةٌ. سَارَةُ سَعِيدَةٌ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "hand-written sample"
+      },
+      "image": {
+        "src": "images/sample/p3.svg",
+        "alt": "زهرة حمراء في الحديقة وسارة تبتسم."
+      },
+      "symbols": [],
+      "teacher_review": {
+        "status": "rejected",
+        "edited_text": null,
+        "comments": "Too short: the green leaf and telling the grandmother are missing.",
+        "reviewed_at": "2026-11-28"
+      },
+      "questions": [
+        {
+          "question": "ماذا يظهر في الحديقة؟",
+          "options": ["زهرة", "سيارة"],
+          "correct_answer": 0,
+          "feedback_correct": "أحسنت! تظهر زهرة.",
+          "feedback_incorrect": "حاول مرة أخرى."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سهل – القارئ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="reader" class="min-h-screen pb-40">
+  <header class="flex items-center justify-between gap-4 p-4">
+    <a href="index.html" class="text-xl underline rounded focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">الكتب</a>
+    <h1 id="book-title" class="text-3xl font-bold text-center"></h1>
+    <!-- One adult Settings button -->
+    <button id="btn-settings" type="button"
+      class="min-w-16 min-h-16 px-3 rounded-2xl border-2 border-stone-800 bg-white text-lg focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">
+      <span aria-hidden="true">⚙️</span> الإعدادات
+    </button>
+  </header>
+
+  <main class="max-w-3xl mx-auto p-4">
+    <p id="error" role="alert" hidden class="mb-6 rounded-2xl border-2 border-red-800 bg-red-50 p-4 text-2xl text-red-900"></p>
+
+    <!-- Screen readers hear the new page number when the page changes -->
+    <h2 id="page-heading" tabindex="-1" aria-live="polite" class="sr-only"></h2>
+
+    <img id="page-image" src="" alt="" hidden class="w-full rounded-3xl border-2 border-stone-300">
+
+    <p id="page-text" class="mt-6 font-bold"></p>
+
+    <div id="symbols" hidden class="mt-4 flex flex-wrap gap-4"></div>
+
+    <p id="progress" class="mt-6 text-2xl text-center" aria-hidden="true"></p>
+
+    <div id="question" hidden class="mt-6"></div>
+
+    <p id="speech-msg" role="status" class="mt-4 text-xl"></p>
+  </main>
+
+  <!-- Fixed bottom bar. In RTL the first button sits on the RIGHT:
+       السابق (Back) right, استمع middle, التالي (Next) left. -->
+  <nav aria-label="التنقل بين الصفحات" class="fixed bottom-0 inset-x-0 bg-white border-t-2 border-stone-300 p-4">
+    <div class="flex justify-center gap-4">
+      <button id="btn-back" type="button"
+        class="min-w-16 min-h-16 px-6 rounded-2xl bg-stone-800 text-white text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2">
+        <span aria-hidden="true">→</span> السابق
+      </button>
+      <button id="btn-listen" type="button" aria-pressed="false"
+        class="min-w-16 min-h-16 px-6 rounded-2xl bg-blue-800 text-white text-2xl font-bold aria-pressed:bg-blue-950 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2">
+        <span aria-hidden="true">🔊</span> استمع
+      </button>
+      <button id="btn-next" type="button"
+        class="min-w-16 min-h-16 px-6 rounded-2xl bg-stone-800 text-white text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2">
+        التالي <span aria-hidden="true">←</span>
+      </button>
+    </div>
+  </nav>
+
+  <dialog id="settings" aria-labelledby="settings-title" class="m-auto rounded-3xl p-6 w-full max-w-md bg-white">
+    <h2 id="settings-title" class="text-2xl font-bold mb-4">الإعدادات (للكبار)</h2>
+    <div class="flex flex-col gap-6 text-xl">
+      <label class="flex flex-col gap-2">حجم الخط
+        <select id="set-size" class="min-h-12 rounded-xl border-2 border-stone-800 p-2 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">
+          <option value="0">صغير</option>
+          <option value="1">متوسط</option>
+          <option value="2">كبير</option>
+          <option value="3">كبير جدًا</option>
+        </select>
+      </label>
+      <label class="flex items-center gap-3">
+        <input id="set-tashkeel" type="checkbox" class="w-8 h-8 focus-visible:ring-4 focus-visible:ring-blue-700"> إظهار التشكيل
+      </label>
+      <label class="flex items-center gap-3">
+        <input id="set-symbols" type="checkbox" class="w-8 h-8 focus-visible:ring-4 focus-visible:ring-blue-700"> إظهار الرموز
+      </label>
+      <button id="btn-close-settings" type="button"
+        class="min-h-16 rounded-2xl bg-stone-800 text-white text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2">إغلاق</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

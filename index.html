@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سهل – مكتبة القصص</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index" class="min-h-screen">
+  <header class="p-6 text-center">
+    <h1 class="text-5xl font-bold">سهل</h1>
+    <p class="text-2xl mt-2">اختر قصة</p>
+  </header>
+
+  <main class="max-w-4xl mx-auto p-6">
+    <p id="error" role="alert" hidden class="mb-6 rounded-2xl border-2 border-red-800 bg-red-50 p-4 text-2xl text-red-900"></p>
+    <ul id="book-list" class="grid gap-6 sm:grid-cols-2"></ul>
+  </main>
+
+  <footer class="p-6 text-center text-lg">
+    <a href="review.html" class="underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 rounded">صفحة المعلم (تجريبية)</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

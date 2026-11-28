@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سهل – مراجعة المعلم</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="review" class="min-h-screen">
+  <header class="p-6">
+    <h1 id="review-title" class="text-4xl font-bold">مراجعة المعلم</h1>
+    <p class="mt-2 text-xl rounded-xl border-2 border-yellow-800 bg-yellow-50 p-3">
+      واجهة تجريبية للمعلم – بدون تسجيل دخول. لا تظهر الصفحة للطفل إلا بعد موافقة المعلم.
+    </p>
+  </header>
+  <main class="max-w-6xl mx-auto p-6">
+    <p id="error" role="alert" hidden class="mb-6 rounded-2xl border-2 border-red-800 bg-red-50 p-4 text-2xl text-red-900"></p>
+    <div id="review-list" class="flex flex-col gap-8"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
