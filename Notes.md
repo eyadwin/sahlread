@@ -31,3 +31,6 @@
   free daily GPU limit ran out.
 - Prompt lesson: say exactly who is in the picture ("Exactly TWO people… Mama is NOT
   in this picture") or the AI copies everyone from the reference image (p2 had 2 younger brothers).
+- Alt text: Gemini wrote it by looking at each picture; I checked all 6 by hand. Fixed p6 (missed that Rahim apologises) and p2 (brother is shouting, matching the story).
+- Questions: AI made one per page; I checked them by hand. Replaced p6 ("who knows what happened?") with "ماذا يفعل رهيم؟ → يعتذر" so the last question checks the story's lesson.
+- Feedback: made the same on every page and gender-neutral ("إجابة رائعة!" / "هيا نحاول مرة أخرى!"), because the AI used masculine forms and changed the wording on each page.

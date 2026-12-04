@@ -1,0 +1,440 @@
+{
+  "schema_version": "1.0",
+  "book_id": "greedy-rahim",
+  "title": "العِقَابُ",
+  "language": "ar",
+  "direction": "rtl",
+  "age_range": "7-12",
+  "reading_level": "easy-read",
+  "description": "قصة عن صبي يدعى رهيم أكل الكثير من الفواكه بطمع فآلمته معدته واعتذر عن فعله.",
+  "original_title": "العِقَابُ",
+  "cover": "images/greedy-rahim/cover.jpg",
+  "copyright": {
+    "permission_confirmed": true,
+    "source": "Global Storybooks (African Storybook)",
+    "license": "CC BY 3.0",
+    "author": "Adelheid Marie Bwire",
+    "illustrator": "Melany Pietersen",
+    "source_url": "https://global-asp.github.io/storybooks-uk/stories/ar/0342/"
+  },
+  "story_map": {
+    "characters": [
+      {
+        "name": "ماما",
+        "description": "أم الأطفال التي أحضرت الفواكه وحددت موعد أكلها وطلبت من رهيم الاعتذار"
+      },
+      {
+        "name": "رهيم",
+        "description": "أخ طماع أكل الكثير من الفواكه وتألمت معدته ثم اعتذر"
+      },
+      {
+        "name": "الأخ الأصغر",
+        "description": "أخو رهيم الذي نبه لفعله وسأل ماما عن عقابه"
+      },
+      {
+        "name": "الراوي (أنا)",
+        "description": "من إخوة رهيم، يقول إن رهيم غير محترم وأناني"
+      }
+    ],
+    "setting": "في أحد الأيام، في المساء",
+    "events": [
+      "حصول ماما على الفواكه وإخبار الأطفال بأنهم سيأكلونها في المساء.",
+      "أكل رهيم للكثير من الفواكه وتذوقها كلها.",
+      "غضب ماما والإخوة من تصرف رهيم وعدم اعتذاره.",
+      "تحذير ماما لرهيم وأمرها له بالاعتذار فواً.",
+      "شعور رهيم بالمرض وألم في معدته.",
+      "اعتذار رهيم ووعده بأن لا يكون طماعاً بعد اليوم."
+    ],
+    "objects": [
+      "الفواكه"
+    ],
+    "relationships": [
+      "ماما هي أم رهيم والراوي والأخ الأصغر",
+      "رهيم والراوي والأخ الأصغر إخوة"
+    ],
+    "key_message": "عدم الاتصاف بالطمع والاعتذار عند الخطأ"
+  },
+  "pipeline": {
+    "map_model": "gemini-3.6-flash",
+    "rewrite_model": "gemini-3.6-flash",
+    "check_model": "gemini-3.5-flash-lite",
+    "generated_at": "2026-12-01T09:20:03.549100+00:00"
+  },
+  "approval_status": "pending",
+  "pages": [
+    {
+      "page_id": "p1",
+      "page_number": 1,
+      "original_text": "فِي أحَدِ اَلأيَّامِ حَصَلَتْ مَامَا عَلَى اَلكَثِيرِ مِنَ الفَواكِهَ. سَأَلْنَاهَا: “مَتى يُمْكِنُنا أّن نَأخُذَ القَليلَ مِنَها؟” أَجَابَتْ: “سَنَأكُلُ الفَوَاكِهَ في المَسَاءِ”.",
+      "easy_read_text": "ماما تحضر الكثير من الفواكه.\nالأطفال يسألون ماما: \"متى نأخذ الفواكه؟\"\nماما تقول: \"نأكل الفواكه في المساء.\"",
+      "easy_read_tashkeel": "مَامَا تُحَضِّرُ الْكَثِيرَ مِنَ الْفَوَاكِهِ.\nالْأَطْفَالُ يَسْأَلُونَ مَامَا: \"مَتَى نَأْخُذُ الْفَوَاكِهَ؟\"\nمَامَا تَقُولُ: \"نأْكُلُ الْفَوَاكِهَ فِي الْمَسَاءِ.\"",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "src": "images/greedy-rahim/p1.jpg",
+        "alt": "تحمل ماما سلة فواكه ملونة وتقف بجانب رهيم والأخ الصغير."
+      },
+      "symbols": [
+        {
+          "term": "الفواكه",
+          "name": "فاكهة",
+          "src": "symbols/28339.png",
+          "arasaac_id": 28339,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "الأطفال",
+          "name": "طفل",
+          "src": "symbols/6975.png",
+          "arasaac_id": 6975,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "ماما",
+          "name": "أم",
+          "src": "symbols/31148.png",
+          "arasaac_id": 31148,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        }
+      ],
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "comments": "",
+        "reviewed_at": null
+      },
+      "questions": [
+        {
+          "question": "ماذا تحضر ماما؟",
+          "options": [
+            "الفواكه",
+            "الألعاب"
+          ],
+          "correct_answer": 0,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ]
+    },
+    {
+      "page_id": "p2",
+      "page_number": 2,
+      "original_text": "أَخِي رَهِيمْ كَانَ طَمَّاعًا، تَذَوَّقَ كُلَّ الفَواكِهِ، وَأَكَلَ الكَثِيرَ مِنْهَا. صَرَخَ أَخي الصَّغِيرُ: “انْظُرْ مَاذَا فَعَلَ رَهِيمْ”! أَمَّا أَنَا فَقُلتُ: “رَهِيمْ غَيْرُ مُحْتَرَمٍ وَأَنَانِيٌّ”.",
+      "easy_read_text": "رهيم طماع.\nرهيم يتذوق كل الفواكه.\nرهيم يأكل الكثير من الفواكه.\nالأخ الأصغر يصرخ: \"انظر ماذا فعل رهيم!\"\nأنا أقول: \"رهيم غير محترم وأناني.\"",
+      "easy_read_tashkeel": "رَهِيمٌ طَمَّاعٌ.\nرَهِيمٌ يَتَذَوَّقُ كُلَّ الْفَوَاكِهِ.\nرَهِيمٌ يَأْكُلُ الْكَثِيرَ مِنَ الْفَوَاكِهِ.\nالْأَخُ الْأَصْغَرُ يَصْرُخُ: \"انْظُرْ مَاذَا فَعَلَ رَهِيمٌ!\"\nأَنَا أَقُولُ: \"رَهِيمٌ غَيْرُ مُحْتَرَمٍ وَأَنَانِيٌّ.\"",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "src": "images/greedy-rahim/p2.jpg",
+        "alt": "رهيم يأكل الفواكه بفم ممتلئ، والأخ الصغير يشير إليه ويصرخ."
+      },
+      "symbols": [
+        {
+          "term": "رهيم",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "الفواكه",
+          "name": "فاكهة",
+          "src": "symbols/28339.png",
+          "arasaac_id": 28339,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "يأكل",
+          "name": "أكل",
+          "src": "symbols/6456.png",
+          "arasaac_id": 6456,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        }
+      ],
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "comments": "",
+        "reviewed_at": null
+      },
+      "questions": [
+        {
+          "question": "ماذا يأكل رهيم؟",
+          "options": [
+            "الفواكه",
+            "الخضار"
+          ],
+          "correct_answer": 0,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ]
+    },
+    {
+      "page_id": "p3",
+      "page_number": 3,
+      "original_text": "غَضِبَتْ مَامَا مِنْ رَهِيمْ. وَنَحْنُ أَيْضًا غَضِبْنَا مِنْ رَهِيمْ ولَكِنَّهُ لَمْ يَعْتَذِرْ.",
+      "easy_read_text": "ماما تغضب من رهيم.\nنحن نغضب من رهيم.\nرهيم لا يعتذر.",
+      "easy_read_tashkeel": "مَامَا تَغْضَبُ مِنْ رَهِيمٍ.\nنَحْنُ نَغْضَبُ مِنْ رَهِيمٍ.\nرَهِيمٌ لَا يَعْتَذِرُ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "src": "images/greedy-rahim/p3.jpg",
+        "alt": "تقف ماما غاضبة مع الأخ الصغير أمام رهيم الذي يكتف يديه بعناد."
+      },
+      "symbols": [
+        {
+          "term": "ماما",
+          "name": "أم",
+          "src": "symbols/31148.png",
+          "arasaac_id": 31148,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "تغضب",
+          "name": "غضب",
+          "src": "symbols/35539.png",
+          "arasaac_id": 35539,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "رهيم",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        }
+      ],
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "comments": "",
+        "reviewed_at": null
+      },
+      "questions": [
+        {
+          "question": "من الذي غضب من رهيم؟",
+          "options": [
+            "ماما",
+            "بابا"
+          ],
+          "correct_answer": 0,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ]
+    },
+    {
+      "page_id": "p4",
+      "page_number": 4,
+      "original_text": "سَأَلَ أَخِي الصَّغِيرُ: “أَلَنْ تُعَاقِبِي رَهِيمْ؟” حَذَّرَتْ مَامَا رَهِيمْ فَقَاَلتْ: “عَلَيْكَ أَنْ تَعْتَذِرَ حَالَّا”.",
+      "easy_read_text": "الأخ الأصغر يسأل ماما: \"هل تعاقبين رهيم؟\"\nماما تحذر رهيم.\nماما تقول لرهيم: \"اعتذر الآن.\"",
+      "easy_read_tashkeel": "الْأَخُ الْأَصْغَرُ يَسْأَلُ مَامَا: \"هَلْ تُعَاقِبِينَ رَهِيمَ؟\"\nمَامَا تُحَذِّرُ رَهِيمَ.\nمَامَا تَقُولُ لِرَهِيمِ: \"اعْتَذِرِ الْآنَ.\"",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "src": "images/greedy-rahim/p4.jpg",
+        "alt": "ماما تشير بإصبعها نحو رهيم بجدية، بينما يراقبهم الأخ الصغير."
+      },
+      "symbols": [
+        {
+          "term": "ماما",
+          "name": "أم",
+          "src": "symbols/31148.png",
+          "arasaac_id": 31148,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "رهيم",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "يسأل",
+          "name": "سأل",
+          "src": "symbols/9847.png",
+          "arasaac_id": 9847,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        }
+      ],
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "comments": "",
+        "reviewed_at": null
+      },
+      "questions": [
+        {
+          "question": "ماذا قالت ماما لرهيم؟",
+          "options": [
+            "اعتذر الآن",
+            "العب الآن"
+          ],
+          "correct_answer": 0,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ]
+    },
+    {
+      "page_id": "p5",
+      "page_number": 5,
+      "original_text": "بَدَأَ رَهِيمْ بِالشُّعُورِ بِالمَرَضِ. هَمَسَ رَهِيمْ: “مَعِدَتِي تُؤْلِمُنِي”.",
+      "easy_read_text": "رهيم يشعر بالمرض.\nرهيم يهمس: \"معدتي تؤلمني\".",
+      "easy_read_tashkeel": "رَهِيمٌ يَشْعُرُ بِالْمَرَضِ.\nرَهِيمٌ يَهْمِسُ: \"مَعِدَتِي تُؤْلِمُنِي\".",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "src": "images/greedy-rahim/p5.jpg",
+        "alt": "يجلس رهيم على الأرض ويمسك بطنه بألم بجانب سلة قشور الفاكهة."
+      },
+      "symbols": [
+        {
+          "term": "رهيم",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "معدتي",
+          "name": "معدة",
+          "src": "symbols/3309.png",
+          "arasaac_id": 3309,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "يهمس",
+          "name": "يهمس",
+          "src": "symbols/9037.png",
+          "arasaac_id": 9037,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        }
+      ],
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "comments": "",
+        "reviewed_at": null
+      },
+      "questions": [
+        {
+          "question": "ماذا يؤلم رهيم؟",
+          "options": [
+            "المعدة",
+            "اليد"
+          ],
+          "correct_answer": 0,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ]
+    },
+    {
+      "page_id": "p6",
+      "page_number": 6,
+      "original_text": "عَرَفَتْ مَامَا مَاذَا حَصَلَ: “إنَّ الفَوَاكِهَ عَاقَبَتْ رَهِيمْ”! أَخِيرًا اِعْتَذَرَ رَهِيمْ فَقَالَ لَنَا: “لَنْ أَكُونَ طَمَّاعاً بَعْدَ اليَوْمِ”.",
+      "easy_read_text": "ماما تعرف ماذا حدث.\nماما تقول: \"الفواكه تعاقب رهيم.\"\nرهيم يعتذر.\nرهيم يقول: \"لن أكون طماعا بعد اليوم.\"",
+      "easy_read_tashkeel": "مَامَا تَعْرِفُ مَاذَا حَدَثَ.\nمَامَا تَقُولُ: \"الْفَوَاكِهُ تُعَاقِبُ رَهِيمَ.\"\nرَهِيمُ يَعْتَذِرُ.\nرَهِيمُ يَقُولُ: \"لَنْ أَكُونَ طَمَّاعًا بَعْدَ الْيَوْمِ.\"",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "src": "images/greedy-rahim/p6.jpg",
+        "alt": "رهيم يعتذر لماما بحزن، وماما تضع يدها على كتفه وتبتسم، والأخ الصغير يبتسم."
+      },
+      "symbols": [
+        {
+          "term": "ماما",
+          "name": "أم",
+          "src": "symbols/31148.png",
+          "arasaac_id": 31148,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "الفواكه",
+          "name": "فاكهة",
+          "src": "symbols/28339.png",
+          "arasaac_id": 28339,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "رهيم",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        },
+        {
+          "term": "يعتذر",
+          "name": "يعتذر",
+          "src": "symbols/11625.png",
+          "arasaac_id": 11625,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+        }
+      ],
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "comments": "",
+        "reviewed_at": null
+      },
+      "questions": [
+        {
+          "question": "ماذا يفعل رهيم؟",
+          "options": [
+            "يأكل الفواكه",
+            "يعتذر"
+          ],
+          "correct_answer": 1,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ]
+    }
+  ]
+}
