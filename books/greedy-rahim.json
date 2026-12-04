@@ -80,7 +80,7 @@
     "translate_model": "gemini-3.6-flash",
     "en_check_model": "gemini-3.5-flash-lite"
   },
-  "approval_status": "pending",
+  "approval_status": "approved",
   "pages": [
     {
       "page_id": "p1",
@@ -181,11 +181,11 @@
         }
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-04T13:28:57.431Z"
       }
     },
     {
@@ -269,11 +269,11 @@
         }
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-04T13:29:13.204Z"
       }
     },
     {
@@ -365,11 +365,11 @@
         }
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-04T13:29:17.981Z"
       }
     },
     {
@@ -461,11 +461,11 @@
         }
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-04T13:29:22.229Z"
       }
     },
     {
@@ -567,11 +567,11 @@
         }
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-04T13:29:25.860Z"
       }
     },
     {
@@ -673,11 +673,11 @@
         }
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-04T13:29:28.681Z"
       }
     }
   ]
