@@ -10,9 +10,16 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="index" class="min-h-screen">
-  <header class="p-6 text-center">
-    <h1 class="text-5xl font-bold">سهل</h1>
-    <p class="text-2xl mt-2">اختر قصة</p>
+  <header class="p-6">
+    <!-- Language switch: shows the OTHER language, written in that language -->
+    <div class="flex justify-end">
+      <button id="btn-lang" type="button" lang="en"
+        class="min-w-16 min-h-16 px-4 rounded-2xl border-2 border-stone-800 bg-white text-xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">English</button>
+    </div>
+    <div class="text-center">
+      <h1 id="shelf-heading" tabindex="-1" class="text-5xl font-bold focus-visible:outline-none" data-i18n="appName">سهل</h1>
+      <p class="text-2xl mt-2" data-i18n="chooseStory">اختر قصة</p>
+    </div>
   </header>
 
   <main class="max-w-4xl mx-auto p-6">
@@ -21,8 +28,11 @@
   </main>
 
   <footer class="p-6 text-center text-lg">
-    <a href="review.html" class="underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 rounded">صفحة المعلم (تجريبية)</a>
+    <a href="review.html" class="underline focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 rounded" data-i18n="teacherLink">صفحة المعلم (تجريبية)</a>
   </footer>
+
+  <!-- Screen-reader messages, e.g. "Switched to English" -->
+  <p id="announce" class="sr-only" aria-live="polite"></p>
 
   <script src="app.js"></script>
 </body>

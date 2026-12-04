@@ -10,28 +10,35 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="reader" class="min-h-screen pb-40">
-  <header class="flex items-center justify-between gap-4 p-4">
-    <a href="index.html" class="text-xl underline rounded focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">الكتب</a>
+  <!-- Top bar for adults: Books link, book title, language switch, Settings.
+       The child's three buttons are in the bottom bar. -->
+  <header class="flex flex-wrap items-center justify-between gap-4 p-4">
+    <a href="index.html" class="text-xl underline rounded focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700" data-i18n="books">الكتب</a>
     <h1 id="book-title" class="text-3xl font-bold text-center"></h1>
-    <!-- One adult Settings button -->
-    <button id="btn-settings" type="button"
-      class="min-w-16 min-h-16 px-3 rounded-2xl border-2 border-stone-800 bg-white text-lg focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">
-      <span aria-hidden="true">⚙️</span> الإعدادات
-    </button>
+    <div class="flex gap-4">
+      <button id="btn-lang" type="button" lang="en"
+        class="min-w-16 min-h-16 px-3 rounded-2xl border-2 border-stone-800 bg-white text-lg font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">English</button>
+      <button id="btn-settings" type="button"
+        class="min-w-16 min-h-16 px-3 rounded-2xl border-2 border-stone-800 bg-white text-lg focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">
+        <span aria-hidden="true">⚙️</span> <span data-i18n="settings">الإعدادات</span>
+      </button>
+    </div>
   </header>
 
   <main class="max-w-3xl mx-auto p-4">
     <p id="error" role="alert" hidden class="mb-6 rounded-2xl border-2 border-red-800 bg-red-50 p-4 text-2xl text-red-900"></p>
+    <p id="lang-note" hidden class="mb-4 rounded-2xl border-2 border-stone-400 bg-white p-3 text-xl" lang="en"></p>
 
-    <!-- Screen readers hear the new page number when the page changes -->
-    <h2 id="page-heading" tabindex="-1" aria-live="polite" class="sr-only"></h2>
+    <!-- Focus moves here when the page changes, so screen readers start at the top -->
+    <h2 id="page-heading" tabindex="-1" class="sr-only"></h2>
 
+    <!-- 1. Picture at the top -->
     <img id="page-image" src="" alt="" hidden class="w-full rounded-3xl border-2 border-stone-300">
 
-    <p id="page-text" class="mt-6 font-bold"></p>
+    <!-- 2. Text underneath: one sentence per line, symbols next to their sentence -->
+    <div id="page-text" class="mt-6"></div>
 
-    <div id="symbols" hidden class="mt-4 flex flex-wrap gap-4"></div>
-
+    <!-- 3. Progress: "صفحة ٣ من ٦" (screen readers get it from the heading above) -->
     <p id="progress" class="mt-6 text-2xl text-center" aria-hidden="true"></p>
 
     <div id="question" hidden class="mt-6"></div>
@@ -39,29 +46,31 @@
     <p id="speech-msg" role="status" class="mt-4 text-xl"></p>
   </main>
 
-  <!-- Fixed bottom bar. In RTL the first button sits on the RIGHT:
-       السابق (Back) right, استمع middle, التالي (Next) left. -->
-  <nav aria-label="التنقل بين الصفحات" class="fixed bottom-0 inset-x-0 bg-white border-t-2 border-stone-300 p-4">
+  <!-- The child's ONLY three buttons, in a bar fixed to the bottom.
+       The order is Back, Listen, Next. Because <html dir> is set, the row flips by itself:
+       Arabic: Back on the right, Next on the left. English: Back on the left, Next on the right. -->
+  <nav data-i18n-label="navLabel" aria-label="التنقل بين الصفحات" class="fixed bottom-0 inset-x-0 bg-white border-t-2 border-stone-300 p-4">
     <div class="flex justify-center gap-4">
       <button id="btn-back" type="button"
         class="min-w-16 min-h-16 px-6 rounded-2xl bg-stone-800 text-white text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2">
-        <span aria-hidden="true">→</span> السابق
+        <span id="arrow-back" aria-hidden="true">→</span> <span data-i18n="back">السابق</span>
       </button>
       <button id="btn-listen" type="button" aria-pressed="false"
-        class="min-w-16 min-h-16 px-6 rounded-2xl bg-blue-800 text-white text-2xl font-bold aria-pressed:bg-blue-950 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2">
-        <span aria-hidden="true">🔊</span> استمع
+        class="min-w-16 min-h-16 px-6 rounded-2xl bg-blue-800 text-white text-2xl font-bold aria-pressed:bg-blue-950 aria-pressed:ring-4 aria-pressed:ring-yellow-400 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2">
+        <span aria-hidden="true">🔊</span> <span data-i18n="listen">استمع</span>
       </button>
       <button id="btn-next" type="button"
         class="min-w-16 min-h-16 px-6 rounded-2xl bg-stone-800 text-white text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2">
-        التالي <span aria-hidden="true">←</span>
+        <span data-i18n="next">التالي</span> <span id="arrow-next" aria-hidden="true">←</span>
       </button>
     </div>
   </nav>
 
+  <!-- Adult settings. showModal() keeps keyboard focus inside; Escape closes it. -->
   <dialog id="settings" aria-labelledby="settings-title" class="m-auto rounded-3xl p-6 w-full max-w-md bg-white">
-    <h2 id="settings-title" class="text-2xl font-bold mb-4">الإعدادات (للكبار)</h2>
+    <h2 id="settings-title" class="text-2xl font-bold mb-4" data-i18n="settingsTitle">الإعدادات (للكبار)</h2>
     <div class="flex flex-col gap-6 text-xl">
-      <label class="flex flex-col gap-2">حجم الخط
+      <label class="flex flex-col gap-2"><span data-i18n="textSize">حجم الخط</span>
         <select id="set-size" class="min-h-12 rounded-xl border-2 border-stone-800 p-2 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">
           <option value="0">صغير</option>
           <option value="1">متوسط</option>
@@ -69,16 +78,22 @@
           <option value="3">كبير جدًا</option>
         </select>
       </label>
-      <label class="flex items-center gap-3">
-        <input id="set-tashkeel" type="checkbox" class="w-8 h-8 focus-visible:ring-4 focus-visible:ring-blue-700"> إظهار التشكيل
+      <label id="tashkeel-row" class="flex items-center gap-3">
+        <input id="set-tashkeel" type="checkbox" class="w-8 h-8 focus-visible:ring-4 focus-visible:ring-blue-700"> <span data-i18n="showTashkeel">إظهار التشكيل</span>
       </label>
       <label class="flex items-center gap-3">
-        <input id="set-symbols" type="checkbox" class="w-8 h-8 focus-visible:ring-4 focus-visible:ring-blue-700"> إظهار الرموز
+        <input id="set-symbols" type="checkbox" class="w-8 h-8 focus-visible:ring-4 focus-visible:ring-blue-700"> <span data-i18n="showSymbols">إظهار الرموز</span>
       </label>
+      <section aria-labelledby="about-title" class="rounded-2xl border-2 border-stone-300 p-4 text-lg">
+        <h3 id="about-title" class="font-bold mb-2" data-i18n="about">عن هذا الكتاب</h3>
+        <div id="credits"></div>
+      </section>
       <button id="btn-close-settings" type="button"
-        class="min-h-16 rounded-2xl bg-stone-800 text-white text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2">إغلاق</button>
+        class="min-h-16 rounded-2xl bg-stone-800 text-white text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2" data-i18n="close">إغلاق</button>
     </div>
   </dialog>
+
+  <p id="announce" class="sr-only" aria-live="polite"></p>
 
   <script src="app.js"></script>
 </body>

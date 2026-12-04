@@ -10,16 +10,44 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="review" class="min-h-screen">
-  <header class="p-6">
-    <h1 id="review-title" class="text-4xl font-bold">مراجعة المعلم</h1>
-    <p class="mt-2 text-xl rounded-xl border-2 border-yellow-800 bg-yellow-50 p-3">
-      واجهة تجريبية للمعلم – بدون تسجيل دخول. لا تظهر الصفحة للطفل إلا بعد موافقة المعلم.
+  <header class="p-6 max-w-6xl mx-auto">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <a href="index.html" class="text-xl underline rounded focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700" data-i18n="books">الكتب</a>
+      <button id="btn-lang" type="button" lang="en"
+        class="min-w-16 min-h-16 px-4 rounded-2xl border-2 border-stone-800 bg-white text-xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">English</button>
+    </div>
+    <h1 id="review-title" tabindex="-1" class="mt-4 text-4xl font-bold focus-visible:outline-none" data-i18n="reviewTitle">مراجعة المعلم</h1>
+    <p class="mt-2 text-xl rounded-xl border-2 border-yellow-800 bg-yellow-50 p-3" data-i18n="demoNote">
+      واجهة تجريبية للمعلم بدون تسجيل دخول. لا تظهر أي صفحة للطفل إلا بعد موافقة المعلم.
     </p>
   </header>
-  <main class="max-w-6xl mx-auto p-6">
+
+  <main class="max-w-6xl mx-auto px-6 pb-12">
     <p id="error" role="alert" hidden class="mb-6 rounded-2xl border-2 border-red-800 bg-red-50 p-4 text-2xl text-red-900"></p>
+
+    <!-- Book picker, progress and the export button -->
+    <section class="mb-8 rounded-3xl bg-white border-2 border-stone-300 p-6 flex flex-col gap-4">
+      <label class="flex flex-wrap items-center gap-3 text-xl font-bold">
+        <span data-i18n="chooseBook">اختر كتابًا</span>
+        <select id="book-select" class="min-h-12 rounded-xl border-2 border-stone-800 p-2 font-normal focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700"></select>
+      </label>
+      <p id="summary" class="text-2xl font-bold"></p>
+      <p class="text-lg" data-i18n="savedLocally">تُحفظ تغييراتك في هذا المتصفح فقط.</p>
+      <div class="flex flex-wrap gap-4">
+        <button id="btn-export" type="button"
+          class="min-h-16 px-6 rounded-2xl bg-blue-800 text-white text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2" data-i18n="exportBtn">تصدير ملف JSON المحدّث</button>
+        <button id="btn-discard" type="button"
+          class="min-h-16 px-6 rounded-2xl bg-white text-stone-900 border-2 border-stone-800 text-xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2" data-i18n="discardBtn">مسح تغييراتي في هذا المتصفح</button>
+      </div>
+      <!-- After exporting: how to put the file on the website -->
+      <div id="export-help" role="status" hidden class="rounded-2xl border-2 border-blue-800 bg-blue-50 p-4 text-xl"></div>
+    </section>
+
     <div id="review-list" class="flex flex-col gap-8"></div>
   </main>
+
+  <p id="announce" class="sr-only" aria-live="polite"></p>
+
   <script src="app.js"></script>
 </body>
 </html>
