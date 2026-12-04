@@ -1,73 +1,98 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "book_id": "greedy-rahim",
   "title": "العِقَابُ",
+  "title_en": "The Punishment",
   "language": "ar",
+  "languages": [
+    "ar",
+    "en"
+  ],
   "direction": "rtl",
-  "age_range": "7-12",
+  "age_range": "6-12",
+  "source_level": 2,
   "reading_level": "easy-read",
-  "description": "قصة عن صبي يدعى رهيم أكل الكثير من الفواكه بطمع فآلمته معدته واعتذر عن فعله.",
+  "description": "قصة عن صبي يأكل الكثير من الفواكه دون إذن فتؤلمه معدته ثم يعتذر عن طمعه.",
   "original_title": "العِقَابُ",
   "cover": "images/greedy-rahim/cover.jpg",
+  "source_pdf": "source/greedy-rahim.pdf",
   "copyright": {
     "permission_confirmed": true,
-    "source": "Global Storybooks (African Storybook)",
+    "title": "العِقَابُ",
+    "title_en": "Punishment",
+    "source": "Global Storybooks (from the African Storybook)",
+    "source_url": "https://global-asp.github.io/storybooks-uk/stories/ar/0342",
     "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
     "author": "Adelheid Marie Bwire",
     "illustrator": "Melany Pietersen",
-    "source_url": "https://global-asp.github.io/storybooks-uk/stories/ar/0342/"
+    "translator": "Heba Tesheh, Maaouia Haj Mabrouk"
   },
   "story_map": {
     "characters": [
       {
-        "name": "ماما",
-        "description": "أم الأطفال التي أحضرت الفواكه وحددت موعد أكلها وطلبت من رهيم الاعتذار"
+        "name": "رَهيم",
+        "description": "الأخ الأكبر الذي تصرف بطمع وأكل الكثير من الفواكه دون انتظار المساء.",
+        "appearance": "صبي بشرته سمراء وشعره أسود مجعد، يرتدي قميصًا أزرق فاتحًا بمربع في وسطه وسروالًا بنيًا."
       },
       {
-        "name": "رهيم",
-        "description": "أخ طماع أكل الكثير من الفواكه وتألمت معدته ثم اعتذر"
+        "name": "مَامَا",
+        "description": "الأم التي أحضرت الفواكه ووجهت رَهيم عندما أخطأ.",
+        "appearance": "امرأة تضع نظارات طبية وغطاء رأس أحمر بنقاط برتقالية، وترتدي وشاحًا برتقاليًا وقميصًا ورديًا وتنورة بنفسجية."
       },
       {
-        "name": "الأخ الأصغر",
-        "description": "أخو رهيم الذي نبه لفعله وسأل ماما عن عقابه"
+        "name": "الأخت",
+        "description": "الأخت التي انتقدت تصرف رَهيم وانزعجت من أنانيته.",
+        "appearance": "فتاة بشعر مرفوع للأعلى، ترتدي قميصًا بنفسجيًا مزينًا بأشكال قلوب وردية."
       },
       {
-        "name": "الراوي (أنا)",
-        "description": "من إخوة رهيم، يقول إن رهيم غير محترم وأناني"
+        "name": "الأخ الصغير",
+        "description": "الأخ الأصغر الذي لاحظ ما فعله رَهيم وسأل الأم عن عقابه.",
+        "appearance": "صبي صغير يرتدي قميصًا برتقاليًا عليه نجمة وسروالًا أزرق."
       }
     ],
-    "setting": "في أحد الأيام، في المساء",
+    "setting": "المنزل",
     "events": [
-      "حصول ماما على الفواكه وإخبار الأطفال بأنهم سيأكلونها في المساء.",
-      "أكل رهيم للكثير من الفواكه وتذوقها كلها.",
-      "غضب ماما والإخوة من تصرف رهيم وعدم اعتذاره.",
-      "تحذير ماما لرهيم وأمرها له بالاعتذار فواً.",
-      "شعور رهيم بالمرض وألم في معدته.",
-      "اعتذار رهيم ووعده بأن لا يكون طماعاً بعد اليوم."
+      "أحضرت الأم سلة مليئة بالفواكه وقررت أن يأكلوها في المساء.",
+      "أكل رَهيم الكثير من الفواكه وقضم منها بطمع قبل حلول المساء.",
+      "غضبت الأم والإخوة من تصرف رَهيم وعدم اعتذاره.",
+      "طلبت الأم من رَهيم أن يعتذر حالًا.",
+      "شعرت معدة رَهيم بالألم بسبب كثرة الفواكه التي أكلها.",
+      "اعتذر رَهيم لأسرته ووعد بألا يكون طمّاعًا بعد اليوم."
     ],
     "objects": [
-      "الفواكه"
+      "سلة الفواكه (تضم أناناس، مانجو، كمثرى، تفاح، موز، برتقال)"
     ],
     "relationships": [
-      "ماما هي أم رهيم والراوي والأخ الأصغر",
-      "رهيم والراوي والأخ الأصغر إخوة"
+      "مَامَا هي أم رَهيم والراوية والأخ الصغير",
+      "رَهيم والراوية والأخ الصغير هم إخوة"
     ],
-    "key_message": "عدم الاتصاف بالطمع والاعتذار عند الخطأ"
+    "key_message": "عدم الطمع والأنانية، والاعتذار عند ارتكاب الخطأ."
   },
   "pipeline": {
-    "map_model": "gemini-3.6-flash",
+    "read_model": "gemini-3-flash-preview",
     "rewrite_model": "gemini-3.6-flash",
     "check_model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-01T09:20:03.549100+00:00"
+    "image_check_model": "gemini-3.6-flash",
+    "image_edit_model": "gemini-3.1-flash-image",
+    "generated_at": "2026-12-04T12:57:47.088256+00:00",
+    "map_model": "gemini-3.6-flash",
+    "translate_model": "gemini-3.6-flash",
+    "en_check_model": "gemini-3.5-flash-lite"
   },
   "approval_status": "pending",
   "pages": [
     {
       "page_id": "p1",
       "page_number": 1,
-      "original_text": "فِي أحَدِ اَلأيَّامِ حَصَلَتْ مَامَا عَلَى اَلكَثِيرِ مِنَ الفَواكِهَ. سَأَلْنَاهَا: “مَتى يُمْكِنُنا أّن نَأخُذَ القَليلَ مِنَها؟” أَجَابَتْ: “سَنَأكُلُ الفَوَاكِهَ في المَسَاءِ”.",
-      "easy_read_text": "ماما تحضر الكثير من الفواكه.\nالأطفال يسألون ماما: \"متى نأخذ الفواكه؟\"\nماما تقول: \"نأكل الفواكه في المساء.\"",
-      "easy_read_tashkeel": "مَامَا تُحَضِّرُ الْكَثِيرَ مِنَ الْفَوَاكِهِ.\nالْأَطْفَالُ يَسْأَلُونَ مَامَا: \"مَتَى نَأْخُذُ الْفَوَاكِهَ؟\"\nمَامَا تَقُولُ: \"نأْكُلُ الْفَوَاكِهَ فِي الْمَسَاءِ.\"",
+      "source_page": 2,
+      "source_pages": [
+        2,
+        3
+      ],
+      "original_text": "فِي أَحَدِ أَلْأَيَّامِ حَصَلَتْ مَامَا عَلَى أَلْكَثِيرِ مِنَ أَلْفَوَاكِهِ.\nسَأَلْنَاهَا: \"مَتَى يُمْكِنُنَا أَنْ نَأْخُذَ القَلِيلَ مِنْهَا؟\" أَجَابَتْ: \"سَنَأْكُلُ الفَوَاكِهَ فِي المَسَاءِ\".",
+      "easy_read_text": "ماما تحضر فواكه كثيرة.\nالأولاد يسألون ماما: \"متى نأكل الفواكه؟\"\nماما تقول: \"نأكل الفواكه في المساء.\"",
+      "easy_read_tashkeel": "مَامَا تُحَضِّرُ فَوَاكِهَ كَثِيرَةً.\nالْأَوْلَادُ يَسْأَلُونَ مَامَا: \"مَتَى نَأْكُلُ الْفَوَاكِهَ؟\"\nمَامَا تَقُولُ: \"نَأْكُلُ الْفَوَاكِهَ فِي الْمَسَاءِ.\"",
       "meaning_check": {
         "status": "PASS",
         "attempts": 1,
@@ -75,60 +100,105 @@
         "model": "gemini-3.5-flash-lite"
       },
       "image": {
+        "original_src": "images/greedy-rahim/original/p1.jpg",
         "src": "images/greedy-rahim/p1.jpg",
-        "alt": "تحمل ماما سلة فواكه ملونة وتقف بجانب رهيم والأخ الصغير."
+        "alt": "رهيم والأخت والأخ الصغير ينظرون بشوق إلى سلة الفواكه.",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The edited image maintains the exact same characters and scene while cleaning up the background clutter, with no extra text or scary elements added."
       },
       "symbols": [
-        {
-          "term": "الفواكه",
-          "name": "فاكهة",
-          "src": "symbols/28339.png",
-          "arasaac_id": 28339,
-          "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
-        },
-        {
-          "term": "الأطفال",
-          "name": "طفل",
-          "src": "symbols/6975.png",
-          "arasaac_id": 6975,
-          "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
-        },
         {
           "term": "ماما",
           "name": "أم",
           "src": "symbols/31148.png",
           "arasaac_id": 31148,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "Mama"
+        },
+        {
+          "term": "فواكه",
+          "name": "فاكهة",
+          "src": "symbols/28339.png",
+          "arasaac_id": 28339,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "fruit"
+        },
+        {
+          "term": "الأولاد",
+          "name": "أولاد",
+          "src": "symbols/6975.png",
+          "arasaac_id": 6975,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "children"
+        },
+        {
+          "term": "نأكل",
+          "name": "أكل",
+          "src": "symbols/6456.png",
+          "arasaac_id": 6456,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "eat"
         }
       ],
-      "teacher_review": {
-        "status": "pending",
-        "edited_text": null,
-        "comments": "",
-        "reviewed_at": null
-      },
       "questions": [
         {
-          "question": "ماذا تحضر ماما؟",
+          "question": "متى نأكل الفواكه؟",
           "options": [
-            "الفواكه",
-            "الألعاب"
+            "في المساء",
+            "في الصباح"
           ],
           "correct_answer": 0,
           "feedback_correct": "إجابة رائعة!",
           "feedback_incorrect": "هيا نحاول مرة أخرى!"
         }
-      ]
+      ],
+      "en": {
+        "easy_read_text": "Mama brings a lot of fruit.\nThe children ask Mama: \"When do we eat the fruit?\"\nMama says: \"We eat the fruit in the evening.\"",
+        "image_alt": "Rahim, Sister and Little Brother look at the fruit basket. They are excited.",
+        "questions": [
+          {
+            "question": "When do we eat the fruit?",
+            "options": [
+              "In the evening",
+              "In the morning"
+            ],
+            "correct_answer": 0,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite",
+          "human_edit": "wording made consistent by hand"
+        }
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
     },
     {
       "page_id": "p2",
       "page_number": 2,
-      "original_text": "أَخِي رَهِيمْ كَانَ طَمَّاعًا، تَذَوَّقَ كُلَّ الفَواكِهِ، وَأَكَلَ الكَثِيرَ مِنْهَا. صَرَخَ أَخي الصَّغِيرُ: “انْظُرْ مَاذَا فَعَلَ رَهِيمْ”! أَمَّا أَنَا فَقُلتُ: “رَهِيمْ غَيْرُ مُحْتَرَمٍ وَأَنَانِيٌّ”.",
-      "easy_read_text": "رهيم طماع.\nرهيم يتذوق كل الفواكه.\nرهيم يأكل الكثير من الفواكه.\nالأخ الأصغر يصرخ: \"انظر ماذا فعل رهيم!\"\nأنا أقول: \"رهيم غير محترم وأناني.\"",
-      "easy_read_tashkeel": "رَهِيمٌ طَمَّاعٌ.\nرَهِيمٌ يَتَذَوَّقُ كُلَّ الْفَوَاكِهِ.\nرَهِيمٌ يَأْكُلُ الْكَثِيرَ مِنَ الْفَوَاكِهِ.\nالْأَخُ الْأَصْغَرُ يَصْرُخُ: \"انْظُرْ مَاذَا فَعَلَ رَهِيمٌ!\"\nأَنَا أَقُولُ: \"رَهِيمٌ غَيْرُ مُحْتَرَمٍ وَأَنَانِيٌّ.\"",
+      "source_page": 4,
+      "source_pages": [
+        4,
+        5
+      ],
+      "original_text": "أَخِي رَهِيمُ كَانَ طَمَّاعًا، تَذَوَّقَ كُلَّ الْفَوَاكِهِ، وَأَكَلَ الْكَثِيرَ مِنْهَا.\nصَرَخَ أَخِي الصَّغِيرُ: \"انْظُرْ مَاذَا فَعَلَ رَهِيمٌ\"! أَمَّا أَنَا فَقُلْتُ: \"رَهِيمٌ غَيْرُ مُحْتَرِمٍ وَأَنَانِيٌّ\".",
+      "easy_read_text": "رهيم طماع.\nرهيم يتذوق كل الفواكه.\nرهيم يأكل الكثير من الفواكه.\nالأخ الصغير يصرخ: \"انظر ماذا فعل رهيم!\"\nالأخت تقول: \"رهيم غير محترم وأناني.\"",
+      "easy_read_tashkeel": "رَهِيمٌ طَمَّاعٌ.\nرَهِيمٌ يَتَذَوَّقُ كُلَّ الْفَوَاكِهِ.\nرَهِيمٌ يَأْكُلُ الْكَثِيرَ مِنَ الْفَوَاكِهِ.\nالْأَخُ الصَّغِيرُ يَصْرُخُ: \"انْظُرْ مَاذَا فَعَلَ رَهِيمٌ!\"\nالْأُخْتُ تَقُولُ: \"رَهِيمٌ غَيْرُ مُحْتَرِمٍ وَأَنَانِيٌّ.\"",
       "meaning_check": {
         "status": "PASS",
         "attempts": 1,
@@ -136,25 +206,22 @@
         "model": "gemini-3.5-flash-lite"
       },
       "image": {
+        "original_src": "images/greedy-rahim/original/p2.jpg",
         "src": "images/greedy-rahim/p2.jpg",
-        "alt": "رهيم يأكل الفواكه بفم ممتلئ، والأخ الصغير يشير إليه ويصرخ."
+        "alt": "رهيم يأكل الفواكه بطمع. فمه مليء، وفي يديه فاكهة أخرى.",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The edited image maintains consistent character design and visual context while appropriately illustrating the story event."
       },
       "symbols": [
-        {
-          "term": "رهيم",
-          "name": "ولد",
-          "src": "symbols/7176.png",
-          "arasaac_id": 7176,
-          "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
-        },
         {
           "term": "الفواكه",
           "name": "فاكهة",
           "src": "symbols/28339.png",
           "arasaac_id": 28339,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "fruit"
         },
         {
           "term": "يأكل",
@@ -162,15 +229,10 @@
           "src": "symbols/6456.png",
           "arasaac_id": 6456,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "eats"
         }
       ],
-      "teacher_review": {
-        "status": "pending",
-        "edited_text": null,
-        "comments": "",
-        "reviewed_at": null
-      },
       "questions": [
         {
           "question": "ماذا يأكل رهيم؟",
@@ -182,14 +244,49 @@
           "feedback_correct": "إجابة رائعة!",
           "feedback_incorrect": "هيا نحاول مرة أخرى!"
         }
-      ]
+      ],
+      "en": {
+        "easy_read_text": "Rahim is greedy.\nRahim tastes all the fruit.\nRahim eats a lot of fruit.\nLittle Brother shouts: \"Look what Rahim did!\"\nSister says: \"Rahim is rude and selfish.\"",
+        "image_alt": "Rahim eats the fruit greedily. His mouth is full, and he holds more fruit.",
+        "questions": [
+          {
+            "question": "What does Rahim eat?",
+            "options": [
+              "Fruit",
+              "Vegetables"
+            ],
+            "correct_answer": 0,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite",
+          "human_edit": "wording made consistent by hand"
+        }
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
     },
     {
       "page_id": "p3",
       "page_number": 3,
-      "original_text": "غَضِبَتْ مَامَا مِنْ رَهِيمْ. وَنَحْنُ أَيْضًا غَضِبْنَا مِنْ رَهِيمْ ولَكِنَّهُ لَمْ يَعْتَذِرْ.",
-      "easy_read_text": "ماما تغضب من رهيم.\nنحن نغضب من رهيم.\nرهيم لا يعتذر.",
-      "easy_read_tashkeel": "مَامَا تَغْضَبُ مِنْ رَهِيمٍ.\nنَحْنُ نَغْضَبُ مِنْ رَهِيمٍ.\nرَهِيمٌ لَا يَعْتَذِرُ.",
+      "source_page": 6,
+      "source_pages": [
+        6,
+        7
+      ],
+      "original_text": "غَضِبَتْ مَامَا مِنْ رَهِيمٍ.\nوَنَحْنُ أَيْضًا غَضِبْنَا مِنْ رَهِيمْ وَلَكِنَّهُ لَمْ يَعْتَذِرْ.",
+      "easy_read_text": "ماما تغضب من رهيم.\nالأخت تغضب من رهيم.\nالأخ الصغير يغضب من رهيم.\nرهيم لا يعتذر.",
+      "easy_read_tashkeel": "مَامَا تَغْضَبُ مِنْ رَهِيمٍ.\nالْأُخْتُ تَغْضَبُ مِنْ رَهِيمٍ.\nالْأَخُ الصَّغِيرُ يَغْضَبُ مِنْ رَهِيمٍ.\nرَهِيمٌ لَا يَعْتَذِرُ.",
       "meaning_check": {
         "status": "PASS",
         "attempts": 1,
@@ -197,8 +294,12 @@
         "model": "gemini-3.5-flash-lite"
       },
       "image": {
+        "original_src": "images/greedy-rahim/original/p3.jpg",
         "src": "images/greedy-rahim/p3.jpg",
-        "alt": "تقف ماما غاضبة مع الأخ الصغير أمام رهيم الذي يكتف يديه بعناد."
+        "alt": "ماما تقف غاضبة ويداها على خصرها، أمام سلة الفواكه المأكولة.",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The edited image preserves the original characters, event, and tone with no text or scary additions."
       },
       "symbols": [
         {
@@ -207,7 +308,8 @@
           "src": "symbols/31148.png",
           "arasaac_id": 31148,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "Mama"
         },
         {
           "term": "تغضب",
@@ -215,7 +317,8 @@
           "src": "symbols/35539.png",
           "arasaac_id": 35539,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "gets angry"
         },
         {
           "term": "رهيم",
@@ -223,34 +326,63 @@
           "src": "symbols/7176.png",
           "arasaac_id": 7176,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "Rahim"
         }
       ],
-      "teacher_review": {
-        "status": "pending",
-        "edited_text": null,
-        "comments": "",
-        "reviewed_at": null
-      },
       "questions": [
         {
-          "question": "من الذي غضب من رهيم؟",
+          "question": "كيف تشعر ماما؟",
           "options": [
-            "ماما",
-            "بابا"
+            "سعيدة",
+            "غاضبة"
           ],
-          "correct_answer": 0,
+          "correct_answer": 1,
           "feedback_correct": "إجابة رائعة!",
           "feedback_incorrect": "هيا نحاول مرة أخرى!"
         }
-      ]
+      ],
+      "en": {
+        "easy_read_text": "Mama gets angry with Rahim.\nSister gets angry with Rahim.\nLittle Brother gets angry with Rahim.\nRahim does not say sorry.",
+        "image_alt": "Mama stands angry with her hands on her hips in front of the basket of eaten fruit.",
+        "questions": [
+          {
+            "question": "How does Mama feel?",
+            "options": [
+              "Happy",
+              "Angry"
+            ],
+            "correct_answer": 1,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
     },
     {
       "page_id": "p4",
       "page_number": 4,
-      "original_text": "سَأَلَ أَخِي الصَّغِيرُ: “أَلَنْ تُعَاقِبِي رَهِيمْ؟” حَذَّرَتْ مَامَا رَهِيمْ فَقَاَلتْ: “عَلَيْكَ أَنْ تَعْتَذِرَ حَالَّا”.",
-      "easy_read_text": "الأخ الأصغر يسأل ماما: \"هل تعاقبين رهيم؟\"\nماما تحذر رهيم.\nماما تقول لرهيم: \"اعتذر الآن.\"",
-      "easy_read_tashkeel": "الْأَخُ الْأَصْغَرُ يَسْأَلُ مَامَا: \"هَلْ تُعَاقِبِينَ رَهِيمَ؟\"\nمَامَا تُحَذِّرُ رَهِيمَ.\nمَامَا تَقُولُ لِرَهِيمِ: \"اعْتَذِرِ الْآنَ.\"",
+      "source_page": 8,
+      "source_pages": [
+        8,
+        9
+      ],
+      "original_text": "سَأَلَ أَخِي الصَّغِيرُ: \"أَلَنْ تُعَاقِبِي رَهِيمَ؟\"\nحَذَّرَتْ مَامَا رَهِيمُ فَقَالَتْ: \"عَلَيْكَ أَنْ تَعْتَذِرَ حَالًا\".",
+      "easy_read_text": "الأخ الصغير يسأل ماما: \"هل تعاقبين رهيم؟\"\nماما تحذر رهيم.\nماما تقول: \"اعتذر الآن.\"",
+      "easy_read_tashkeel": "الأَخُ الصَّغِيرُ يَسْأَلُ مَامَا: \"هَلْ تُعَاقِبِينَ رَهِيمَ؟\"\nمَامَا تُحَذِّرُ رَهِيمَ.\nمَامَا تَقُولُ: \"اِعْتَذِرِ الْآنَ.\"",
       "meaning_check": {
         "status": "PASS",
         "attempts": 1,
@@ -258,8 +390,12 @@
         "model": "gemini-3.5-flash-lite"
       },
       "image": {
+        "original_src": "images/greedy-rahim/original/p4.jpg",
         "src": "images/greedy-rahim/p4.jpg",
-        "alt": "ماما تشير بإصبعها نحو رهيم بجدية، بينما يراقبهم الأخ الصغير."
+        "alt": "ماما تنظر بغضب إلى رهيم الحزين، والأخت والأخ الصغير ينظران بقلق.",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The edited image accurately reflects the text by showing the mother giving a stern, warning expression to the older boy while maintaining character consistency."
       },
       "symbols": [
         {
@@ -268,15 +404,8 @@
           "src": "symbols/31148.png",
           "arasaac_id": 31148,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
-        },
-        {
-          "term": "رهيم",
-          "name": "ولد",
-          "src": "symbols/7176.png",
-          "arasaac_id": 7176,
-          "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "Mama"
         },
         {
           "term": "يسأل",
@@ -284,34 +413,72 @@
           "src": "symbols/9847.png",
           "arasaac_id": 9847,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "asks"
+        },
+        {
+          "term": "رهيم",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "Rahim"
         }
       ],
-      "teacher_review": {
-        "status": "pending",
-        "edited_text": null,
-        "comments": "",
-        "reviewed_at": null
-      },
       "questions": [
         {
-          "question": "ماذا قالت ماما لرهيم؟",
+          "question": "ماذا تقول ماما؟",
           "options": [
-            "اعتذر الآن",
-            "العب الآن"
+            "اذهب للعب",
+            "اعتذر الآن"
           ],
-          "correct_answer": 0,
+          "correct_answer": 1,
           "feedback_correct": "إجابة رائعة!",
           "feedback_incorrect": "هيا نحاول مرة أخرى!"
         }
-      ]
+      ],
+      "en": {
+        "easy_read_text": "Little Brother asks Mama: \"Are you punishing Rahim?\"\nMama warns Rahim.\nMama says: \"Say sorry now.\"",
+        "image_alt": "Mama looks angrily at sad Rahim, and Sister and Little Brother look worried.",
+        "questions": [
+          {
+            "question": "What does Mama say?",
+            "options": [
+              "Go play",
+              "Say sorry now"
+            ],
+            "correct_answer": 1,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
     },
     {
       "page_id": "p5",
       "page_number": 5,
-      "original_text": "بَدَأَ رَهِيمْ بِالشُّعُورِ بِالمَرَضِ. هَمَسَ رَهِيمْ: “مَعِدَتِي تُؤْلِمُنِي”.",
-      "easy_read_text": "رهيم يشعر بالمرض.\nرهيم يهمس: \"معدتي تؤلمني\".",
-      "easy_read_tashkeel": "رَهِيمٌ يَشْعُرُ بِالْمَرَضِ.\nرَهِيمٌ يَهْمِسُ: \"مَعِدَتِي تُؤْلِمُنِي\".",
+      "source_page": 10,
+      "source_pages": [
+        10,
+        11
+      ],
+      "original_text": "بَدَأَ رَهِيمُ بِالشُّعُورِ بِالمَرَضِ.\nهَمَسَ رَهيمْ: \"مَعِدَتي تُؤْلِمُني\".",
+      "easy_read_text": "رهيم يشعر بالمرض.\nرهيم يهمس: \"معدتي تؤلمني.\"",
+      "easy_read_tashkeel": "رَهِيمٌ يَشْعُرُ بِالْمَرَضِ.\nرَهِيمٌ يَهْمِسُ: \"مَعِدَتِي تُؤْلِمُنِي.\"",
       "meaning_check": {
         "status": "PASS",
         "attempts": 1,
@@ -319,8 +486,12 @@
         "model": "gemini-3.5-flash-lite"
       },
       "image": {
+        "original_src": "images/greedy-rahim/original/p5.jpg",
         "src": "images/greedy-rahim/p5.jpg",
-        "alt": "يجلس رهيم على الأرض ويمسك بطنه بألم بجانب سلة قشور الفاكهة."
+        "alt": "رهيم يمسك بطنه من الألم، وماما تنظر إليه بقلق.",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The edit simplifies the illustration by removing motion lines while retaining the characters, context, and clear meaning without adding distracting elements."
       },
       "symbols": [
         {
@@ -329,7 +500,26 @@
           "src": "symbols/7176.png",
           "arasaac_id": 7176,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "Rahim"
+        },
+        {
+          "term": "بالمرض",
+          "name": "مرض",
+          "src": "symbols/7040.png",
+          "arasaac_id": 7040,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "sick"
+        },
+        {
+          "term": "يهمس",
+          "name": "همس",
+          "src": "symbols/9037.png",
+          "arasaac_id": 9037,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "whispers"
         },
         {
           "term": "معدتي",
@@ -337,42 +527,64 @@
           "src": "symbols/3309.png",
           "arasaac_id": 3309,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
-        },
-        {
-          "term": "يهمس",
-          "name": "يهمس",
-          "src": "symbols/9037.png",
-          "arasaac_id": 9037,
-          "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "stomach"
         }
       ],
-      "teacher_review": {
-        "status": "pending",
-        "edited_text": null,
-        "comments": "",
-        "reviewed_at": null
-      },
       "questions": [
         {
           "question": "ماذا يؤلم رهيم؟",
           "options": [
-            "المعدة",
-            "اليد"
+            "رأسه",
+            "معدته"
           ],
-          "correct_answer": 0,
+          "correct_answer": 1,
           "feedback_correct": "إجابة رائعة!",
           "feedback_incorrect": "هيا نحاول مرة أخرى!"
         }
-      ]
+      ],
+      "en": {
+        "easy_read_text": "Rahim feels sick.\nRahim whispers: \"My stomach hurts.\"",
+        "image_alt": "Rahim holds his stomach in pain. Mama looks at him with worry.",
+        "questions": [
+          {
+            "question": "What hurts Rahim?",
+            "options": [
+              "His head",
+              "His stomach"
+            ],
+            "correct_answer": 1,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite",
+          "human_edit": "wording made consistent by hand"
+        }
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
     },
     {
       "page_id": "p6",
       "page_number": 6,
-      "original_text": "عَرَفَتْ مَامَا مَاذَا حَصَلَ: “إنَّ الفَوَاكِهَ عَاقَبَتْ رَهِيمْ”! أَخِيرًا اِعْتَذَرَ رَهِيمْ فَقَالَ لَنَا: “لَنْ أَكُونَ طَمَّاعاً بَعْدَ اليَوْمِ”.",
-      "easy_read_text": "ماما تعرف ماذا حدث.\nماما تقول: \"الفواكه تعاقب رهيم.\"\nرهيم يعتذر.\nرهيم يقول: \"لن أكون طماعا بعد اليوم.\"",
-      "easy_read_tashkeel": "مَامَا تَعْرِفُ مَاذَا حَدَثَ.\nمَامَا تَقُولُ: \"الْفَوَاكِهُ تُعَاقِبُ رَهِيمَ.\"\nرَهِيمُ يَعْتَذِرُ.\nرَهِيمُ يَقُولُ: \"لَنْ أَكُونَ طَمَّاعًا بَعْدَ الْيَوْمِ.\"",
+      "source_page": 12,
+      "source_pages": [
+        12,
+        13
+      ],
+      "original_text": "عَرَفَتْ مَامَا مَاذَا حَصَلَ: \"إِنَّ الْفَوَاكِهَ عاقَبَتْ رَهيمُ\"!\nأَخِيرًا اعْتَذَرَ رَهِيمُ فَقَالَ لَنَا: \"لَنْ أَكُونَ طَمَّاعاً بَعْدَ اليَوْمِ\".",
+      "easy_read_text": "ماما تعرف ما حدث.\nماما تقول: \"الفواكه عاقبت رهيم!\"\nرهيم يعتذر.\nرهيم يقول: \"لن أكون طماعًا بعد اليوم.\"",
+      "easy_read_tashkeel": "مَامَا تَعْرِفُ مَا حَدَثَ.\nمَامَا تَقُولُ: \"الْفَوَاكِهُ عَاقَبَتْ رَهِيمَ!\"\nرَهِيمٌ يَعْتَذِرُ.\nرَهِيمٌ يَقُولُ: \"لَنْ أَكُونَ طَمَّاعًا بَعْدَ الْيَوْمِ.\"",
       "meaning_check": {
         "status": "PASS",
         "attempts": 1,
@@ -380,8 +592,12 @@
         "model": "gemini-3.5-flash-lite"
       },
       "image": {
+        "original_src": "images/greedy-rahim/original/p6.jpg",
         "src": "images/greedy-rahim/p6.jpg",
-        "alt": "رهيم يعتذر لماما بحزن، وماما تضع يدها على كتفه وتبتسم، والأخ الصغير يبتسم."
+        "alt": "رهيم يبكي ويعتذر. ماما تبتسم له، والأخت والأخ الصغير حوله.",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The edited image enhances the boy's emotional expression (showing remorse/tears) to match the story's apology while maintaining character consistency and image quality."
       },
       "symbols": [
         {
@@ -390,7 +606,8 @@
           "src": "symbols/31148.png",
           "arasaac_id": 31148,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "Mama"
         },
         {
           "term": "الفواكه",
@@ -398,7 +615,8 @@
           "src": "symbols/28339.png",
           "arasaac_id": 28339,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "fruit"
         },
         {
           "term": "رهيم",
@@ -406,35 +624,61 @@
           "src": "symbols/7176.png",
           "arasaac_id": 7176,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "Rahim"
         },
         {
           "term": "يعتذر",
-          "name": "يعتذر",
+          "name": "آسف",
           "src": "symbols/11625.png",
           "arasaac_id": 11625,
           "source": "ARASAAC",
-          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain)."
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "says sorry"
         }
       ],
-      "teacher_review": {
-        "status": "pending",
-        "edited_text": null,
-        "comments": "",
-        "reviewed_at": null
-      },
       "questions": [
         {
           "question": "ماذا يفعل رهيم؟",
           "options": [
-            "يأكل الفواكه",
-            "يعتذر"
+            "يعتذر",
+            "يأكل الفواكه"
           ],
-          "correct_answer": 1,
+          "correct_answer": 0,
           "feedback_correct": "إجابة رائعة!",
           "feedback_incorrect": "هيا نحاول مرة أخرى!"
         }
-      ]
+      ],
+      "en": {
+        "easy_read_text": "Mama knows what happened.\nMama says: \"The fruit punished Rahim!\"\nRahim says sorry.\nRahim says: \"I will not be greedy anymore.\"",
+        "image_alt": "Rahim cries and says sorry. Mama smiles at him. Sister and Little Brother stand around him.",
+        "questions": [
+          {
+            "question": "What does Rahim do?",
+            "options": [
+              "Says sorry",
+              "Eats the fruit"
+            ],
+            "correct_answer": 0,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite",
+          "human_edit": "wording made consistent by hand"
+        }
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
     }
   ]
 }

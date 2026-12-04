@@ -1,5 +1,12 @@
 {
   "books": [
-    { "book_id": "sample", "file": "sample.json" }
+    {
+      "book_id": "sample",
+      "file": "sample.json"
+    },
+    {
+      "book_id": "greedy-rahim",
+      "file": "greedy-rahim.json"
+    }
   ]
 }
