@@ -1,13 +1,87 @@
-/* Only what Tailwind can't do easily. */
-body {
-  background: #FFFAF5;
-  color: #1C1917;
-  font-family: "Noto Naskh Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+/* SahlRead – only what Tailwind can't do easily: fonts, colours as names,
+   focus rings, the "press" feel of the buttons, and reduced motion. */
+
+/* ---------- Fonts (stored in fonts/, SIL Open Font License) ----------
+   Baloo Bhaijaan 2: round, friendly letters for buttons, titles and English text.
+   Scheherazade New: a clear Naskh made for reading, with roomy tashkeel. Used for the Arabic story text. */
+@font-face { font-family: "Baloo Bhaijaan 2"; font-weight: 500; font-display: swap;
+  src: url("fonts/baloo-bhaijaan-2-arabic-500-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200E; }
+@font-face { font-family: "Baloo Bhaijaan 2"; font-weight: 700; font-display: swap;
+  src: url("fonts/baloo-bhaijaan-2-arabic-700-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200E; }
+@font-face { font-family: "Baloo Bhaijaan 2"; font-weight: 800; font-display: swap;
+  src: url("fonts/baloo-bhaijaan-2-arabic-800-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200E; }
+@font-face { font-family: "Baloo Bhaijaan 2"; font-weight: 500; font-display: swap;
+  src: url("fonts/baloo-bhaijaan-2-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2190-2199; }
+@font-face { font-family: "Baloo Bhaijaan 2"; font-weight: 700; font-display: swap;
+  src: url("fonts/baloo-bhaijaan-2-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2190-2199; }
+@font-face { font-family: "Baloo Bhaijaan 2"; font-weight: 800; font-display: swap;
+  src: url("fonts/baloo-bhaijaan-2-latin-800-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2190-2199; }
+@font-face { font-family: "Scheherazade New"; font-weight: 400; font-display: swap;
+  src: url("fonts/scheherazade-new-arabic-400-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200E; }
+@font-face { font-family: "Scheherazade New"; font-weight: 700; font-display: swap;
+  src: url("fonts/scheherazade-new-arabic-700-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200E; }
+@font-face { font-family: "Scheherazade New"; font-weight: 400; font-display: swap;
+  src: url("fonts/scheherazade-new-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2190-2199; }
+@font-face { font-family: "Scheherazade New"; font-weight: 700; font-display: swap;
+  src: url("fonts/scheherazade-new-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F, U+20AC, U+2122, U+2190-2199; }
+
+/* ---------- Colours, taken from the story's own pictures ----------
+   paper    #FFFAF5  page background (from the project brief)
+   ink      #2B1D16  text and outlines, a warm near-black (15.7:1 on paper)
+   plum     #5B2450  Back / Next, from the sister's shirt (11.6:1 with white text)
+   teal     #155E63  Listen, from Rahim's shirt (7.5:1 with white text)
+   marigold #F2B632  the sunlight behind every picture; decoration only, never text
+   bark     #5E4B3E  quieter text (7.9:1 on paper) */
+:root {
+  --paper: #FFFAF5; --ink: #2B1D16; --plum: #5B2450; --plum-dark: #3E1737;
+  --teal: #155E63; --teal-dark: #0C3F43; --marigold: #F2B632; --bark: #5E4B3E;
 }
 
-#page-text { line-height: 2; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Baloo Bhaijaan 2", "Segoe UI", Tahoma, Arial, sans-serif;
+}
 
-dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
+/* The story text: Scheherazade for Arabic (tashkeel stays clear), Baloo for English */
+.story-text:lang(ar) { font-family: "Scheherazade New", "Baloo Bhaijaan 2", serif; line-height: 2.1; font-weight: 700; }
+.story-text:lang(en) { font-family: "Baloo Bhaijaan 2", "Segoe UI", sans-serif; line-height: 1.6; font-weight: 700; }
+
+/* One clear focus ring everywhere: ink outline with a paper gap, visible on every colour */
+:focus-visible {
+  outline: 4px solid var(--ink);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--paper);
+}
+#page-heading:focus-visible, h1:focus-visible { outline: none; box-shadow: none; }
+
+/* Chunky buttons that look pressable: a solid darker "base" under each one.
+   Pressing moves the button down onto its base (shows the press happened). */
+.btn-chunky {
+  border: 3px solid var(--ink);
+  box-shadow: 0 6px 0 var(--ink);
+  transform: translateY(0);
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+.btn-chunky:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 2px 0 var(--ink); }
+.btn-chunky:focus-visible { box-shadow: 0 6px 0 var(--ink), 0 0 0 3px var(--paper); }
+
+/* Arrows point the way the page turns: icons are drawn for left-to-right and mirrored in Arabic */
+[dir="rtl"] .flip-rtl { transform: scaleX(-1); }
+
+dialog::backdrop { background: rgba(43, 29, 22, 0.55); }
+
+button:disabled { opacity: 0.4; cursor: not-allowed; box-shadow: none; }
 
 /* Respect reduced motion: no transitions or animations */
 @media (prefers-reduced-motion: reduce) {
@@ -17,5 +91,3 @@ dialog::backdrop { background: rgba(0, 0, 0, 0.5); }
     scroll-behavior: auto !important;
   }
 }
-
-button:disabled { opacity: 0.45; cursor: not-allowed; }

@@ -18,7 +18,8 @@ A child sees a page **only** when `teacher_review.status` is `"approved"`. An AI
 | `reader.html` | Child reader: Listen / Back / Next, Arabic/English switch, adult Settings with book credits |
 | `review.html` | Teacher review (demo, no login): original vs edited picture, original vs Easy-Read text, edit Arabic and English, approve / reject, export JSON |
 | `app.js` | Shared code, including the publication rule |
-| `style.css` | What Tailwind can't do (reduced motion, backdrop) |
+| `style.css` | Fonts, colour names, focus ring, button press, reduced motion (what Tailwind can't do) |
+| `fonts/` | Baloo Bhaijaan 2 (buttons, titles, English) and Scheherazade New (Arabic story text), stored here so no font service is called; SIL Open Font License |
 | `books/books.json` | List of books (a static site can't list a folder) |
 | `books/<book-id>.json` | One file per book |
 | `images/<book-id>/` | Easy-Read pictures (`cover`, `p1`, `p2` …); the book's original pictures are in `original/` |
@@ -49,3 +50,6 @@ Then open http://localhost:8000 (not by double-clicking the file).
 - Pictograms: ARASAAC (https://arasaac.org), author Sergio Palao, licence CC BY-NC-SA, property of the Government of Aragón (Spain).
 - Story: "العقاب" by Adelheid Marie Bwire, illustrated by Melany Pietersen, translated by Heba Tesheh and Maaouia Haj Mabrouk, from Global Storybooks (African Storybook), CC BY 3.0. The Easy-Read text and pictures are changes made by SahlRead.
 - `books/sample.json` is a test book written by the team, with placeholder pictures. It is no longer listed in `books/books.json`.
+
+## Look and feel
+The colours come from the story's own pictures: plum (Back/Next) from the sister's shirt, teal (Listen) from Rahim's shirt, and the yellow of every background under each picture. White text on plum is 11.6:1 and on teal 7.5:1; ink text on the cream page is 15.7:1. The child's buttons are chunky and press down when used, with an icon above the word.

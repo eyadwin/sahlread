@@ -12,7 +12,7 @@ const LABELS = {
   ar: {
     langName: "العربية", switched: "تم التغيير إلى العربية.",
     // bookshelf
-    indexTitle: "سهل – مكتبة القصص", appName: "سهل", chooseStory: "اختر قصة",
+    indexTitle: "سهل – مكتبة القصص", appName: "سهل", tagline: "قصص سهلة القراءة", chooseStory: "اختر قصة",
     noBooks: "لا توجد كتب جاهزة بعد.", teacherLink: "صفحة المعلم (تجريبية)",
     // reader
     books: "الكتب", settings: "الإعدادات", back: "السابق", listen: "استمع", next: "التالي",
@@ -48,10 +48,10 @@ const LABELS = {
     originalPic: "الصورة الأصلية", editedPic: "الصورة المبسّطة",
     originalPicAlt: (n) => "الصورة الأصلية من الكتاب، صفحة " + toArabicDigits(n),
     pictureCheck: "فحص الصورة", notAdapted: "لم تُعدّل الصورة (بقيت الأصلية).",
-    originalText: "النص الأصلي", easyText: "النص المبسّط (يمكنك تعديله)",
+    originalText: "النص الأصلي", fromPages: (ps) => "من الكتاب الأصلي: " + (ps.length > 1 ? "الصفحتان " + ps.map(toArabicDigits).join(" و") : "الصفحة " + toArabicDigits(ps[0])), easyText: "النص المبسّط (يمكنك تعديله)",
     tashkeelPreview: "كما يراه الطفل مع التشكيل",
     editNote: "إذا عدّلت النص، يرى الطفل نسختك أنت بدون تشكيل.",
-    meaningCheck: "فحص المعنى", attempts: "المحاولات", model: "النموذج", feedback: "ملاحظات",
+    meaningCheck: "فحص المعنى", result: "النتيجة", attempts: "المحاولات", model: "النموذج", feedback: "ملاحظات",
     symbolsTitle: "الرموز", englishTitle: "النسخة الإنجليزية",
     englishText: "النص الإنجليزي (يمكنك تعديله)", englishAlt: "النص البديل للصورة بالإنجليزية",
     englishCheck: "فحص الترجمة", noEnglishVersion: "لا توجد نسخة إنجليزية لهذه الصفحة.",
@@ -65,7 +65,7 @@ const LABELS = {
   },
   en: {
     langName: "English", switched: "Switched to English.",
-    indexTitle: "SahlRead – Story library", appName: "SahlRead", chooseStory: "Choose a story",
+    indexTitle: "SahlRead – Story library", appName: "SahlRead", tagline: "Easy-Read stories", chooseStory: "Choose a story",
     noBooks: "No books are ready yet.", teacherLink: "Teacher page (demo)",
     books: "Books", settings: "Settings", back: "Back", listen: "Listen", next: "Next",
     navLabel: "Page navigation",
@@ -99,10 +99,10 @@ const LABELS = {
     originalPic: "Original picture", editedPic: "Easy-Read picture",
     originalPicAlt: (n) => "Original picture from the book, page " + n,
     pictureCheck: "Picture check", notAdapted: "The picture was not edited (the original was kept).",
-    originalText: "Original text", easyText: "Easy-Read text (you can edit it)",
+    originalText: "Original text", fromPages: (ps) => "From the original book: " + (ps.length > 1 ? "pages " + ps.join(" and ") : "page " + ps[0]), easyText: "Easy-Read text (you can edit it)",
     tashkeelPreview: "What the child sees with tashkeel",
     editNote: "If you edit the text, the child sees your version without tashkeel.",
-    meaningCheck: "Meaning check", attempts: "Attempts", model: "Model", feedback: "Feedback",
+    meaningCheck: "Meaning check", result: "Result", attempts: "Attempts", model: "Model", feedback: "Feedback",
     symbolsTitle: "Symbols", englishTitle: "English version",
     englishText: "English text (you can edit it)", englishAlt: "English picture alt text",
     englishCheck: "Translation check", noEnglishVersion: "This page has no English version.",
@@ -262,16 +262,19 @@ function renderShelf() {
     const a = el("a", {
       href: "reader.html?book=" + encodeURIComponent(book.book_id),
       lang: LANG === "en" && book.title_en ? "en" : "ar",
-      class: "flex flex-col items-center gap-4 rounded-3xl bg-white p-6 shadow border-2 border-stone-300 hover:border-stone-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700"
+      class: "group block rounded-[28px]"
     });
-    // The title is written under the cover, so the cover image is decorative (alt="")
-    if (book.cover) a.appendChild(el("img", { src: book.cover, alt: "", class: "w-full rounded-2xl" }));
-    a.appendChild(el("span", { class: "text-3xl font-bold" }, title));
+    // The cover looks like a book: a thick plum spine on the side where the book opens,
+    // sitting on the story's yellow. The title is written under it, so the image is decorative (alt="").
+    const cover = el("div", { class: "overflow-hidden rounded-e-[24px] rounded-s-lg border-[3px] border-ink border-s-[18px] border-s-plum bg-white shadow-[0_12px_0_var(--color-marigold)] group-hover:shadow-[0_12px_0_var(--color-ink)]" });
+    if (book.cover) cover.appendChild(el("img", { src: book.cover, alt: "", class: "block w-full aspect-square object-cover" }));
+    a.appendChild(cover);
+    a.appendChild(el("span", { class: "mt-6 block text-center text-3xl font-extrabold group-hover:underline underline-offset-8" }, title));
     li.appendChild(a);
     list.appendChild(li);
     shown++;
   }
-  if (shown === 0) list.appendChild(el("li", { class: "text-2xl" }, T().noBooks));
+  if (shown === 0) list.appendChild(el("li", { class: "text-2xl font-bold text-bark" }, T().noBooks));
 }
 
 /* =====================================================================
@@ -348,9 +351,7 @@ function render(moveFocus) {
   const h1 = document.getElementById("book-title");
   h1.textContent = title;
   h1.lang = LANG === "en" && book.title_en ? "en" : "ar";
-  // Arrows always point the way the page turns: ← is "next" in Arabic, → is "next" in English
-  document.getElementById("arrow-back").textContent = LANG === "ar" ? "→" : "←";
-  document.getElementById("arrow-next").textContent = LANG === "ar" ? "←" : "→";
+  // (The arrows on Back/Next are mirrored by CSS in Arabic, so they always point the way the page turns.)
 
   // English chosen but this book has no English → say so (once, politely)
   const note = document.getElementById("lang-note");
@@ -375,6 +376,13 @@ function render(moveFocus) {
   const progress = T().pageOf(reader.index + 1, total);
   document.getElementById("progress").textContent = progress;
   document.getElementById("page-heading").textContent = progress;
+  // One dot per page: read pages plum, this page yellow and bigger, pages to come empty
+  const dots = document.getElementById("dots");
+  dots.innerHTML = "";
+  for (let i = 0; i < total; i++) {
+    const cls = i === reader.index ? "w-6 h-6 bg-marigold" : i < reader.index ? "w-4 h-4 bg-plum" : "w-4 h-4 bg-white";
+    dots.appendChild(el("span", { class: "self-center rounded-full border-[3px] border-ink " + cls }));
+  }
 
   document.getElementById("btn-back").disabled = reader.index === 0;
   document.getElementById("btn-next").disabled = reader.index === total - 1;
@@ -400,7 +408,7 @@ function renderText(page, lang) {
   // With symbols: a 2-column grid. Column 1 = the symbols of each sentence, column 2 = the sentence.
   // Every sentence starts at the same place, so the layout is the same on every line and every page
   // (predictable layouts are easier for children with cognitive disabilities).
-  box.className = "mt-6 " + (showSymbols ? "grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-4" : "flex flex-col gap-4");
+  box.className = "mt-10 " + (showSymbols ? "grid grid-cols-[auto_1fr] items-center gap-x-5 gap-y-5" : "flex flex-col gap-5");
 
   for (const line of lines) {
     if (showSymbols) {
@@ -414,14 +422,14 @@ function renderText(page, lang) {
       }
       const syms = el("div", { class: "flex gap-2", "aria-hidden": "true" });
       for (const s of here) {
-        const fig = el("span", { class: "flex flex-col items-center rounded-xl bg-white border-2 border-stone-300 p-1" });
+        const fig = el("span", { class: "flex flex-col items-center w-20 rounded-2xl bg-white border-[3px] border-ink px-1 pt-1" });
         fig.appendChild(el("img", { src: s.src, alt: "", class: "w-16 h-16" }));
-        fig.appendChild(el("span", { class: "text-lg" }, lang === "en" ? s.term_en : s.term));
+        fig.appendChild(el("span", { class: "text-base font-bold leading-7 text-center" }, lang === "en" ? s.term_en : s.term));
         syms.appendChild(fig);
       }
       box.appendChild(syms);                       // an empty cell keeps the sentences lined up
     }
-    box.appendChild(el("p", { class: size + " font-bold leading-loose" }, line));
+    box.appendChild(el("p", { class: "story-text " + size }, line));
   }
 }
 
@@ -433,18 +441,23 @@ function renderQuestion(page, lang) {
   if (!q) { box.hidden = true; return; }
   box.hidden = false;
   box.lang = lang;
-  const fs = el("fieldset", { class: "rounded-3xl border-2 border-stone-400 p-4" });
-  fs.appendChild(el("legend", { class: "px-2 text-2xl font-bold" }, q.question));
-  const row = el("div", { class: "flex flex-wrap gap-4 mt-2" });
-  const feedback = el("p", { role: "status", class: "mt-4 text-2xl min-h-8" });
+  const fs = el("fieldset", { class: "rounded-[28px] border-[3px] border-ink bg-white px-5 pb-5" });
+  fs.appendChild(el("legend", { class: "px-3 text-3xl font-extrabold" }, q.question));
+  const row = el("div", { class: "flex flex-wrap gap-4 mt-3" });
+  const feedback = el("p", { role: "status", class: "mt-5 text-2xl font-extrabold min-h-8" });
+  const buttons = [];
   q.options.forEach((opt, i) => {
     const b = el("button", {
       type: "button",
-      class: "min-w-16 min-h-16 px-6 rounded-2xl bg-white border-2 border-stone-800 text-2xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700"
+      class: "btn-chunky min-w-24 min-h-16 px-8 rounded-2xl bg-paper text-ink text-2xl font-extrabold"
     }, opt);
     b.addEventListener("click", () => {
-      feedback.textContent = i === q.correct_answer ? q.feedback_correct : q.feedback_incorrect;
+      const right = i === q.correct_answer;
+      feedback.textContent = right ? q.feedback_correct : q.feedback_incorrect;
+      // the right answer turns teal; a wrong answer changes nothing, so the child simply tries again
+      if (right) b.classList.add("!bg-teal", "!text-white");
     });
+    buttons.push(b);
     row.appendChild(b);
   });
   fs.appendChild(row);
@@ -543,12 +556,13 @@ function renderCredits() {
    Approvals and edits are kept in this browser (localStorage). They reach the
    website only when the teacher exports the JSON and uploads it to GitHub.
    ===================================================================== */
+/* Each status has one colour, used for the badge and the thick stripe on the side of the page card */
 const LABEL_STYLES = {
-  "TEACHER APPROVED": "bg-green-100 text-green-900 border-green-800",
-  "REJECTED": "bg-stone-200 text-stone-900 border-stone-800",
-  "FLAGGED": "bg-red-100 text-red-900 border-red-800",
-  "AI VERIFIED": "bg-blue-100 text-blue-900 border-blue-800",
-  "PENDING": "bg-yellow-100 text-yellow-900 border-yellow-800"
+  "TEACHER APPROVED": { badge: "bg-leaf text-white border-leaf", stripe: "border-s-leaf" },
+  "REJECTED":         { badge: "bg-white text-ink border-ink", stripe: "border-s-bark" },
+  "FLAGGED":          { badge: "bg-alarm text-white border-alarm", stripe: "border-s-alarm" },
+  "AI VERIFIED":      { badge: "bg-teal text-white border-teal", stripe: "border-s-teal" },
+  "PENDING":          { badge: "bg-marigold text-ink border-ink", stripe: "border-s-marigold" }
 };
 
 /* Did any AI check flag this page? (meaning, picture or English) */
@@ -661,8 +675,8 @@ function renderReview() {
 
 /* Small helper: a labelled block of read-only information */
 function infoBlock(title, children, extraClass) {
-  const s = el("section", { class: "rounded-2xl border-2 border-stone-300 p-4 " + (extraClass || "") });
-  s.appendChild(el("h3", { class: "text-xl font-bold mb-2" }, title));
+  const s = el("section", { class: "rounded-2xl border-[3px] border-ink/20 p-4 " + (extraClass || "") });
+  s.appendChild(el("h3", { class: "text-xl font-extrabold mb-2" }, title));
   for (const c of children) s.appendChild(c);
   return s;
 }
@@ -670,10 +684,15 @@ function infoBlock(title, children, extraClass) {
 /* Status of one AI check, e.g. "PASS · Attempts: 1 · Model: gemini-3.5-flash-lite" */
 function checkLine(check, label) {
   const c = check || {};
-  const parts = [label + ": " + (c.status || "-")];
-  if (c.attempts) parts.push(T().attempts + ": " + c.attempts);
-  if (c.model) parts.push(T().model + ": " + c.model);
-  const p = el("p", { class: "text-lg " + (c.status === "FLAGGED" || c.status === "FAIL" ? "text-red-900 font-bold" : "") }, parts.join(" · "));
+  const bad = c.status === "FLAGGED" || c.status === "FAIL";
+  const p = el("p", { class: "flex flex-wrap gap-x-6 gap-y-1 text-lg " + (bad ? "text-alarm font-bold" : "") });
+  p.appendChild(el("span", { class: "font-bold" }, label + ": " + (c.status || "-")));
+  if (c.attempts) p.appendChild(el("span", {}, T().attempts + ": " + c.attempts));
+  if (c.model) {
+    const m = el("span", {}, T().model + ": ");
+    m.appendChild(el("span", { lang: "en", dir: "ltr" }, c.model));     // model names are English
+    p.appendChild(m);
+  }
   return p;
 }
 
@@ -682,14 +701,14 @@ function reviewCard(page) {
   const tr = page.teacher_review;
   const label = reviewLabel(page);
   const card = el("article", {
-    class: "rounded-3xl bg-white p-6 border-4 " + (isFlagged(page) && tr.status === "pending" ? "border-red-700" : "border-stone-300"),
+    class: "rounded-[28px] bg-white p-6 border-[3px] border-ink border-s-[14px] " + LABEL_STYLES[label].stripe,
     "aria-labelledby": "h-" + page.page_id
   });
 
   // ---- heading + status badge ----
   const head = el("div", { class: "flex flex-wrap items-center gap-4 mb-4" });
-  head.appendChild(el("h2", { id: "h-" + page.page_id, class: "text-3xl font-bold" }, n));
-  head.appendChild(el("span", { dir: "ltr", lang: "en", class: "rounded-full border-2 px-4 py-1 font-bold " + LABEL_STYLES[label] }, label));
+  head.appendChild(el("h2", { id: "h-" + page.page_id, class: "text-4xl font-extrabold" }, n));
+  head.appendChild(el("span", { dir: "ltr", lang: "en", class: "rounded-full border-[3px] px-4 py-1 text-lg font-bold " + LABEL_STYLES[label].badge }, label));
   card.appendChild(head);
 
   // ---- pictures: original and edited side by side ----
@@ -697,12 +716,12 @@ function reviewCard(page) {
   const pics = el("div", { class: "grid gap-6 md:grid-cols-2 mb-6" });
   if (im.original_src) {
     const f1 = el("figure", { class: "flex flex-col gap-2" });
-    f1.appendChild(el("img", { src: im.original_src, alt: T().originalPicAlt(page.page_number), class: "w-full rounded-2xl border-2 border-stone-300" }));
+    f1.appendChild(el("img", { src: im.original_src, alt: T().originalPicAlt(page.page_number), class: "w-full rounded-2xl border-[3px] border-ink/20" }));
     f1.appendChild(el("figcaption", { class: "text-xl font-bold" }, T().originalPic));
     pics.appendChild(f1);
   }
   const f2 = el("figure", { class: "flex flex-col gap-2" });
-  if (im.src) f2.appendChild(el("img", { src: im.src, alt: im.alt || "", lang: "ar", class: "w-full rounded-2xl border-2 border-stone-300" }));
+  if (im.src) f2.appendChild(el("img", { src: im.src, alt: im.alt || "", lang: "ar", class: "w-full rounded-2xl border-[3px] border-ink/20" }));
   const cap = el("figcaption", { class: "flex flex-col gap-1" });
   cap.appendChild(el("span", { class: "text-xl font-bold" }, T().editedPic));
   if (im.image_check) cap.appendChild(checkLine({ status: im.image_check }, T().pictureCheck));
@@ -718,13 +737,17 @@ function reviewCard(page) {
 
   // ---- Arabic text: original (read-only) and Easy-Read (editable) ----
   const cols = el("div", { class: "grid gap-6 md:grid-cols-2" });
-  cols.appendChild(infoBlock(T().originalText, [el("p", { lang: "ar", dir: "rtl", class: "text-2xl leading-loose" }, page.original_text)]));
+  // Original text: one line per page of the original book, with the page numbers it came from
+  const origKids = [];
+  if ((page.source_pages || []).length) origKids.push(el("p", { class: "text-lg font-bold text-bark mb-2" }, T().fromPages(page.source_pages)));
+  origKids.push(el("p", { lang: "ar", dir: "rtl", class: "text-2xl leading-loose whitespace-pre-line" }, page.original_text));
+  cols.appendChild(infoBlock(T().originalText, origKids));
 
-  const easy = el("section", { class: "rounded-2xl bg-amber-50 border-2 border-amber-300 p-4" });
+  const easy = el("section", { class: "rounded-2xl bg-[#FFF4D6] border-[3px] border-marigold p-4" });
   const taId = "ta-" + page.page_id;
   easy.appendChild(el("label", { for: taId, class: "block text-xl font-bold mb-2" }, T().easyText));
   const ta = el("textarea", { id: taId, lang: "ar", dir: "rtl", rows: "6", "aria-describedby": "note-" + page.page_id,
-    class: "w-full rounded-xl border-2 border-stone-800 p-3 text-2xl leading-loose bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700" });
+    class: "w-full rounded-xl border-[3px] border-ink p-3 text-2xl leading-loose bg-white" });
   ta.value = tr.edited_text || page.easy_read_text || "";
   easy.appendChild(ta);
   easy.appendChild(el("p", { id: "note-" + page.page_id, class: "mt-2 text-lg" }, T().editNote));
@@ -737,15 +760,15 @@ function reviewCard(page) {
 
   // ---- AI meaning check ----
   const mc = page.meaning_check || {};
-  const mcKids = [checkLine(mc, T().meaningCheck)];
+  const mcKids = [checkLine(mc, T().result)];
   if (mc.feedback) mcKids.push(el("p", { class: "text-lg", lang: "en", dir: "ltr" }, T().feedback + ": " + mc.feedback));
-  card.appendChild(infoBlock(T().meaningCheck, mcKids, "mt-6" + (mc.status === "FLAGGED" ? " border-red-700 bg-red-50" : "")));
+  card.appendChild(infoBlock(T().meaningCheck, mcKids, "mt-6" + (mc.status === "FLAGGED" ? " border-alarm" : "")));
 
   // ---- symbols ----
   if ((page.symbols || []).length) {
     const row = el("ul", { class: "flex flex-wrap gap-4" });
     for (const s of page.symbols) {
-      const li = el("li", { class: "flex flex-col items-center rounded-xl border-2 border-stone-300 p-2 bg-white" });
+      const li = el("li", { class: "flex flex-col items-center rounded-xl border-[3px] border-ink/20 p-2 bg-white" });
       li.appendChild(el("img", { src: s.src, alt: "", class: "w-16 h-16" }));
       li.appendChild(el("span", { lang: "ar", class: "text-xl" }, s.term));
       if (s.term_en) li.appendChild(el("span", { lang: "en", class: "text-lg" }, s.term_en));
@@ -768,13 +791,13 @@ function reviewCard(page) {
   if (qKids.length) card.appendChild(infoBlock(T().questionTitle, qKids, "mt-6"));
 
   // ---- English version (editable) ----
-  const en = el("section", { class: "mt-6 rounded-2xl border-2 p-4 " + (((page.en || {}).check || {}).status === "FLAGGED" ? "border-red-700 bg-red-50" : "border-stone-300") });
+  const en = el("section", { class: "mt-6 rounded-2xl border-[3px] p-4 " + (((page.en || {}).check || {}).status === "FLAGGED" ? "border-alarm" : "border-ink/20") });
   en.appendChild(el("h3", { class: "text-xl font-bold mb-2" }, T().englishTitle));
   if (hasEnglish(page)) {
     const enId = "ta-en-" + page.page_id;
     en.appendChild(el("label", { for: enId, class: "block text-lg font-bold mb-1" }, T().englishText));
     const taEn = el("textarea", { id: enId, lang: "en", dir: "ltr", rows: "5",
-      class: "w-full rounded-xl border-2 border-stone-800 p-3 text-xl bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700" });
+      class: "w-full rounded-xl border-[3px] border-ink p-3 text-xl bg-white" });
     taEn.value = tr.edited_text_en || page.en.easy_read_text;
     en.appendChild(taEn);
     const ea = el("p", { class: "mt-2 text-lg" });
@@ -799,7 +822,7 @@ function reviewCard(page) {
   const cBox = el("div", { class: "mt-6" });
   cBox.appendChild(el("label", { for: cId, class: "block text-xl font-bold mb-2" }, T().comments));
   const cm = el("textarea", { id: cId, rows: "2",
-    class: "w-full rounded-xl border-2 border-stone-800 p-3 text-xl bg-white focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700" });
+    class: "w-full rounded-xl border-[3px] border-ink p-3 text-xl bg-white" });
   cm.value = tr.comments || "";
   cBox.appendChild(cm);
   card.appendChild(cBox);
@@ -807,7 +830,7 @@ function reviewCard(page) {
   // ---- decision buttons + a status message read by screen readers ----
   const actions = el("div", { class: "mt-6 flex flex-wrap gap-4" });
   const status = el("p", { role: "status", class: "mt-4 text-xl font-bold min-h-8" });
-  const btnClass = "min-w-16 min-h-16 px-6 rounded-2xl text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2 ";
+  const btnClass = "min-w-16 min-h-16 px-6 rounded-2xl text-2xl font-bold ";
   const decide = (newStatus, msg) => {
     tr.status = newStatus;
     tr.reviewed_at = newStatus === "pending" ? null : new Date().toISOString();
@@ -820,14 +843,14 @@ function reviewCard(page) {
     if (again) again.focus();
     fresh.querySelector('[role="status"]').textContent = msg;
   };
-  const approve = el("button", { type: "button", "data-action": "approved", class: btnClass + "bg-green-800 text-white" }, "✓ " + T().approve);
+  const approve = el("button", { type: "button", "data-action": "approved", class: btnClass + "btn-chunky bg-leaf text-white" }, "✓ " + T().approve);
   approve.addEventListener("click", () => decide("approved", T().nowApproved(n)));
-  const reject = el("button", { type: "button", "data-action": "rejected", class: btnClass + "bg-white text-stone-900 border-2 border-stone-800" }, "✗ " + T().reject);
+  const reject = el("button", { type: "button", "data-action": "rejected", class: btnClass + "btn-chunky bg-white text-ink" }, "✗ " + T().reject);
   reject.addEventListener("click", () => decide("rejected", T().nowRejected(n)));
   actions.appendChild(approve);
   actions.appendChild(reject);
   if (tr.status !== "pending") {
-    const back = el("button", { type: "button", "data-action": "pending", class: btnClass + "bg-white text-stone-900 border-2 border-stone-500" }, T().toPending);
+    const back = el("button", { type: "button", "data-action": "pending", class: btnClass + "bg-transparent text-ink underline underline-offset-4" }, T().toPending);
     back.addEventListener("click", () => decide("pending", T().nowPending(n)));
     actions.appendChild(back);
   }

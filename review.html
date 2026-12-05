@@ -4,50 +4,62 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>سهل – مراجعة المعلم</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" href="style.css">
+  <!-- Our colour names for Tailwind (bg-plum, text-ink …). The meaning of each colour is in style.css. -->
+  <style type="text/tailwindcss">
+    @theme {
+      --color-paper: #FFFAF5; --color-ink: #2B1D16; --color-bark: #5E4B3E;
+      --color-plum: #5B2450; --color-plum-dark: #3E1737;
+      --color-teal: #155E63; --color-teal-dark: #0C3F43;
+      --color-marigold: #F2B632; --color-leaf: #1E5B2E; --color-alarm: #A11D21;
+    }
+  </style>
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body data-page="review" class="min-h-screen">
-  <header class="p-6 max-w-6xl mx-auto">
+  <header class="max-w-6xl mx-auto px-6 pt-6">
     <div class="flex flex-wrap items-center justify-between gap-4">
-      <a href="index.html" class="text-xl underline rounded focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700" data-i18n="books">الكتب</a>
+      <a href="index.html" class="inline-flex items-center gap-2 min-h-16 px-4 rounded-2xl border-[3px] border-ink bg-white text-lg font-bold">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h14"/></svg>
+        <span data-i18n="books">الكتب</span>
+      </a>
       <button id="btn-lang" type="button" lang="en"
-        class="min-w-16 min-h-16 px-4 rounded-2xl border-2 border-stone-800 bg-white text-xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700">English</button>
+        class="min-w-16 min-h-16 px-5 rounded-2xl border-[3px] border-ink bg-white text-xl font-bold">English</button>
     </div>
-    <h1 id="review-title" tabindex="-1" class="mt-4 text-4xl font-bold focus-visible:outline-none" data-i18n="reviewTitle">مراجعة المعلم</h1>
-    <p class="mt-2 text-xl rounded-xl border-2 border-yellow-800 bg-yellow-50 p-3" data-i18n="demoNote">
+    <h1 id="review-title" tabindex="-1" class="mt-6 text-5xl font-extrabold" data-i18n="reviewTitle">مراجعة المعلم</h1>
+    <p class="mt-3 text-xl text-bark font-bold" data-i18n="demoNote">
       واجهة تجريبية للمعلم بدون تسجيل دخول. لا تظهر أي صفحة للطفل إلا بعد موافقة المعلم.
     </p>
   </header>
 
-  <main class="max-w-6xl mx-auto px-6 pb-12">
-    <p id="error" role="alert" hidden class="mb-6 rounded-2xl border-2 border-red-800 bg-red-50 p-4 text-2xl text-red-900"></p>
+  <main class="max-w-6xl mx-auto px-6 pt-8 pb-16">
+    <p id="error" role="alert" hidden class="mb-6 rounded-2xl border-[3px] border-alarm bg-white p-4 text-2xl text-alarm"></p>
 
-    <!-- Book picker, progress and the export button -->
-    <section class="mb-8 rounded-3xl bg-white border-2 border-stone-300 p-6 flex flex-col gap-4">
-      <label class="flex flex-wrap items-center gap-3 text-xl font-bold">
-        <span data-i18n="chooseBook">اختر كتابًا</span>
-        <select id="book-select" class="min-h-12 rounded-xl border-2 border-stone-800 p-2 font-normal focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700"></select>
-      </label>
-      <p id="summary" class="text-2xl font-bold"></p>
-      <p class="text-lg" data-i18n="savedLocally">تُحفظ تغييراتك في هذا المتصفح فقط.</p>
+    <!-- Book picker, how far the review is, and publishing -->
+    <section aria-labelledby="summary" class="mb-10 rounded-[28px] bg-white border-[3px] border-ink p-6 flex flex-col gap-5">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <label class="flex flex-col gap-2 text-xl font-bold">
+          <span data-i18n="chooseBook">اختر كتابًا</span>
+          <select id="book-select" class="min-h-14 min-w-56 rounded-xl border-[3px] border-ink bg-white px-3 text-xl font-bold"></select>
+        </label>
+        <p id="summary" class="text-3xl font-extrabold"></p>
+      </div>
+      <p class="text-lg text-bark" data-i18n="savedLocally">تُحفظ تغييراتك في هذا المتصفح فقط.</p>
       <div class="flex flex-wrap gap-4">
         <button id="btn-export" type="button"
-          class="min-h-16 px-6 rounded-2xl bg-blue-800 text-white text-2xl font-bold focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2" data-i18n="exportBtn">تصدير ملف JSON المحدّث</button>
+          class="btn-chunky min-h-16 px-6 rounded-2xl bg-teal text-white text-2xl font-extrabold" data-i18n="exportBtn">تصدير ملف JSON المحدّث</button>
         <button id="btn-discard" type="button"
-          class="min-h-16 px-6 rounded-2xl bg-white text-stone-900 border-2 border-stone-800 text-xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-700 focus-visible:ring-offset-2" data-i18n="discardBtn">مسح تغييراتي في هذا المتصفح</button>
+          class="min-h-16 px-5 rounded-2xl bg-white text-ink border-[3px] border-ink text-xl font-bold" data-i18n="discardBtn">مسح تغييراتي في هذا المتصفح</button>
       </div>
       <!-- After exporting: how to put the file on the website -->
-      <div id="export-help" role="status" hidden class="rounded-2xl border-2 border-blue-800 bg-blue-50 p-4 text-xl"></div>
+      <div id="export-help" hidden class="rounded-2xl border-[3px] border-teal bg-white p-4 text-xl"></div>
     </section>
 
-    <div id="review-list" class="flex flex-col gap-8"></div>
+    <div id="review-list" class="flex flex-col gap-12"></div>
   </main>
 
   <p id="announce" class="sr-only" aria-live="polite"></p>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
