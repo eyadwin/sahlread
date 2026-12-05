@@ -73,6 +73,18 @@ body {
   transform: translateY(0);
   transition: transform 80ms ease, box-shadow 80ms ease;
 }
+/* ---------- Hover: show that something can be clicked ----------
+   (only on devices with a mouse, so touch screens don't get "stuck" hover colours) */
+a[href], button:not(:disabled), select, summary, label:has(> input), input[type="checkbox"] { cursor: pointer; }
+@media (hover: hover) {
+  /* chunky buttons rise a little on hover, and sink when pressed */
+  .btn-chunky:hover:not(:disabled) { transform: translateY(-3px); box-shadow: 0 9px 0 var(--ink); }
+  /* white and cream buttons get a soft yellow fill (ink text stays 14:1) */
+  button.bg-white:hover:not(:disabled), a.bg-white:hover, .btn-chunky.bg-paper:hover:not(:disabled) { background-color: #FFEDB8; }
+  /* text links get a thicker underline */
+  a.underline:hover { text-decoration-thickness: 3px; color: var(--ink); }
+  button.underline:hover { text-decoration-thickness: 3px; }
+}
 .btn-chunky:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 2px 0 var(--ink); }
 .btn-chunky:focus-visible { box-shadow: 0 6px 0 var(--ink), 0 0 0 3px var(--paper); }
 

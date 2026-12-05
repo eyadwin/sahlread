@@ -80,7 +80,7 @@
     "translate_model": "gemini-3.6-flash",
     "en_check_model": "gemini-3.5-flash-lite"
   },
-  "approval_status": "approved",
+  "approval_status": "partial",
   "pages": [
     {
       "page_id": "p1",
@@ -181,11 +181,11 @@
         }
       },
       "teacher_review": {
-        "status": "approved",
+        "status": "rejected",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": "2026-12-04T13:28:57.431Z"
+        "reviewed_at": "2026-12-05T10:47:17.681Z"
       }
     },
     {
