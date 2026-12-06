@@ -663,6 +663,13 @@ async function initReview() {
   });
   document.getElementById("btn-export").addEventListener("click", exportBook);
   document.getElementById("btn-discard").addEventListener("click", discardChanges);
+  // Read every book's title first, so the book list shows real titles, not file IDs
+  await Promise.all(review.list.map(async b => {
+    try {
+      const bk = await loadJSON("books/" + b.file);              // open the book file
+      review.titles[b.book_id] = { ar: bk.title, en: bk.title_en }; // remember its titles
+    } catch (e) { /* if a book can't load, the list shows its ID instead */ }
+  }));
   await openBook(entry.book_id);
 }
 
