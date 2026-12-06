@@ -34,3 +34,25 @@
 - Alt text: Gemini wrote it by looking at each picture; I checked all 6 by hand. Fixed p6 (missed that Rahim apologises) and p2 (brother is shouting, matching the story).
 - Questions: AI made one per page; I checked them by hand. Replaced p6 ("who knows what happened?") with "ماذا يفعل رهيم؟ → يعتذر" so the last question checks the story's lesson.
 - Feedback: made the same on every page and gender-neutral ("إجابة رائعة!" / "هيا نحاول مرة أخرى!"), because the AI used masculine forms and changed the wording on each page.
+
+## Second book: يوم تركت المنزل ذاهباً إلى المدينة (to-the-city)
+- "The day I left home for the city" by Lesley Koyi and Ursula Nafula, illustrated by Brian Wambi,
+  translated by Maged Hassan. Global Storybooks / African Storybook, CC BY 4.0. Level 3 (harder text),
+  chosen to show a bigger Easy-Read difference than العقاب (Level 2).
+- 16 PDF pages joined 2 → 1 into 8 SahlRead pages. The teacher uploads the PDF with the Stage 1 upload button.
+- All 8 pages passed the independent meaning check. English passed too. 16 recorded voice files (Arabic + English).
+- Human fixes after the first run: the HUMAN FIX alt-text cell from العقاب had been run on this book by mistake
+  (alt text mentioned رهيم) → cleared and rewritten. The story map called the boy «الراوي» → changed to «الصبي».
+  p4 grammar «نقود» → «نقودًا». Lesson: never run a book-specific HUMAN FIX cell on another book.
+- Picture check FLAGGED p4 correctly: the edit emptied the bus, but the text says it is full → the original picture is used.
+- p8: the picture check passed the edit, but the edit removed the caller (named in the text) and the man on crutches
+  → the original picture is used. Lesson: the picture check misses things that are removed; a person must look.
+- Symbols checked by eye: «الصبي» had a hopscotch picture (ARASAAC 10282) → boy symbol 7176. «المدينة» had a
+  village picture (2823) → relabelled «قرية» (the pages say القرية / قريته). «الأطفال» one boy → group 6975.
+- Cover: cropped the picture out of the Global Storybooks title page (no flag or text).
+
+## Reader: recorded voice
+- Listen now plays the recorded MP3 from Colab (page.audio.ar / .en) when there is one.
+- It uses the browser voice instead when the book has no recordings (العقاب) or when the teacher edited
+  that page's text (the recording would say different words from the screen).
+- Pressing Listen again, turning the page, or switching language stops the voice.

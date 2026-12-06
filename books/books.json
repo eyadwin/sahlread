@@ -3,6 +3,10 @@
     {
       "book_id": "greedy-rahim",
       "file": "greedy-rahim.json"
+    },
+    {
+      "book_id": "to-the-city",
+      "file": "to-the-city.json"
     }
   ]
 }

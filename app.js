@@ -477,14 +477,49 @@ function voiceFor(lang) {
   return reader.voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang)) || null;
 }
 
+/* ---------- Listen, part 1: the RECORDED voice (made once in Colab, Stage 9c) ----------
+   If the page has an MP3 for this language (page.audio.ar / page.audio.en), we play it:
+   it sounds much more natural than the browser voice.
+   We do NOT play it when the teacher edited that page's text, because the recording
+   would then say different words from the ones on the screen. */
+let currentAudio = null;                                  // the MP3 that is playing now (or null)
+
+function recordedAudioFor(page, lang) {
+  const tr = page.teacher_review || {};
+  const edited = lang === "en" ? tr.edited_text_en : tr.edited_text;
+  if (edited) return null;                                // text changed → recording no longer matches
+  return (page.audio && page.audio[lang]) || null;        // e.g. "audio/to-the-city/p1-ar.mp3"
+}
+
 function toggleListen() {
   const btn = document.getElementById("btn-listen");
   const msg = document.getElementById("speech-msg");
   msg.textContent = "";
-  if (!("speechSynthesis" in window)) { msg.textContent = T().noSpeech; return; }
   if (btn.getAttribute("aria-pressed") === "true") { stopSpeech(); return; }   // pressing again stops
   const page = reader.pages[reader.index];
   const lang = contentLang(page);
+
+  // 1) Try the recorded voice first
+  const src = recordedAudioFor(page, lang);
+  if (src) {
+    const audio = new Audio(src);
+    currentAudio = audio;
+    btn.setAttribute("aria-pressed", "true");
+    audio.onended = () => { currentAudio = null; btn.setAttribute("aria-pressed", "false"); };
+    // If the file is missing or can't play, quietly use the browser voice instead
+    audio.onerror = () => { if (currentAudio === audio) { currentAudio = null; btn.setAttribute("aria-pressed", "false"); speakWithBrowser(page, lang); } };
+    audio.play().catch(() => audio.onerror());            // play() can be refused, e.g. by some phones
+    return;                                               // plays the CURRENT page only
+  }
+  // 2) No recording (or the teacher edited the text): use the browser voice
+  speakWithBrowser(page, lang);
+}
+
+/* ---------- Listen, part 2: the browser voice (Web Speech API) ---------- */
+function speakWithBrowser(page, lang) {
+  const btn = document.getElementById("btn-listen");
+  const msg = document.getElementById("speech-msg");
+  if (!("speechSynthesis" in window)) { msg.textContent = T().noSpeech; return; }
   const voice = voiceFor(lang);
   if (!voice) { msg.textContent = lang === "ar" ? LABELS.ar.noVoice : LABELS.en.noVoice; return; }
   // Arabic is read WITH tashkeel when there is no teacher edit: it helps the voice pronounce words correctly
@@ -497,7 +532,13 @@ function toggleListen() {
   speechSynthesis.speak(u);                               // reads the CURRENT page only
 }
 
+/* Stops BOTH kinds of voice: the recorded MP3 and the browser voice */
 function stopSpeech() {
+  if (currentAudio) {                                     // stop the recorded voice
+    const a = currentAudio;
+    currentAudio = null;                                  // set first, so its onerror doesn't start the browser voice
+    a.pause();
+  }
   if ("speechSynthesis" in window) speechSynthesis.cancel();
   const btn = document.getElementById("btn-listen");
   if (btn) btn.setAttribute("aria-pressed", "false");

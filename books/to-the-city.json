@@ -1,0 +1,920 @@
+{
+  "schema_version": "1.1",
+  "book_id": "to-the-city",
+  "title": "يوم تركت المنزل ذاهباً إلى المدينة",
+  "title_en": "The Day I Left Home for the City",
+  "language": "ar",
+  "languages": [
+    "ar",
+    "en"
+  ],
+  "direction": "rtl",
+  "age_range": "6-12",
+  "source_level": 3,
+  "reading_level": "easy-read",
+  "description": "قصة صبي يسافر بمفرده في رحلة بالحافلة من قريته إلى المدينة الكبيرة للبحث عن عمّه.",
+  "original_title": "يوم تركت المنزل ذاهباً إلى المدينة",
+  "cover": "images/to-the-city/cover.jpg",
+  "source_pdf": "source/to-the-city.pdf",
+  "copyright": {
+    "permission_confirmed": true,
+    "title": "يوم تركت المنزل ذاهباً إلى المدينة",
+    "title_en": "The day I left home for the city",
+    "source": "Global Storybooks (from the African Storybook)",
+    "source_url": "https://global-asp.github.io/storybooks-uk/stories/ar/0324/",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "author": "Lesley Koyi, Ursula Nafula",
+    "illustrator": "Brian Wambi",
+    "translator": "Maged Hassan"
+  },
+  "story_map": {
+    "characters": [
+      {
+        "name": "الصبي",
+        "description": "صبي يتنقل من قريته إلى المدينة الكبيرة.",
+        "appearance": "صبي بشرته داكنة يرتدي قميصاً أبيض بياقة زرقاء وبنطالاً وردياً مخطئاً ويحمل حقيبة ظهر حمراء وخضراء."
+      },
+      {
+        "name": "الرجل صاحب الحقيبة الخضراء",
+        "description": "راكب يجلس بجوار الصبي في الحافلة ويبدو عليه القلق.",
+        "appearance": "رجل يرتدي معطفاً رمادياً ممزقاً ويمسك بحقيبة قماشية خضراء بيده."
+      }
+    ],
+    "setting": "محطة الحافلات ثم داخل الحافلة المتجهة من القرية إلى المدينة الكبيرة.",
+    "events": [
+      "وصول الصبي إلى محطة القرية المزدحمة والعثور على الحافلة المتجهة غرباً إلى المدينة.",
+      "تنافس الركاب على الصعود وتخزين الأمتعة والبحث عن المقاعد.",
+      "جلوس الصبي بجوار النافذة وبجانبه رجل يحتضن حقيبة خضراء وتفكيره في مغادرة قريته.",
+      "تجول الباعة الجائلين لبيع المأكولات والمشروبات للركاب داخل الحافلة.",
+      "طلاق صفير الحافلة وخروج الباعة منها استعداداً للتحرك.",
+      "انطلاق الحافلة وارتفاع درجة الحرارة ورغبة الصبي في النوم.",
+      "تفكير الصبي بأمه وأخيه وأرانبه في المنزل وتذكره لعنوان عمّه في المدينة.",
+      "وصول الحافلة إلى مقصدها بعد تسع ساعات ونزول الصبي للبحث عن عمّه."
+    ],
+    "objects": [
+      "الحافلة",
+      "حقيبة الظهر",
+      "الحقيبة الخضراء",
+      "التذاكر",
+      "سلال البضائع والمأكولات"
+    ],
+    "relationships": [
+      "الصبي وأمه وأخوه (في القرية)",
+      "الصبي وعمّه (الذي يقطن في المدينة الكبيرة)"
+    ],
+    "key_message": "مواجهة التغيير والانطلاق نحو تجربة جديدة مع بقاء الذكريات والأمل."
+  },
+  "pipeline": {
+    "read_model": "gemini-3.5-flash-lite",
+    "rewrite_model": "gemini-3.6-flash",
+    "check_model": "gemini-3.5-flash-lite",
+    "image_check_model": "gemini-3.6-flash",
+    "image_edit_model": "gemini-3.1-flash-image",
+    "generated_at": "2026-12-05T18:47:23.575917+00:00",
+    "map_model": "gemini-3.6-flash",
+    "translate_model": "gemini-3.6-flash",
+    "en_check_model": "gemini-3.5-flash-lite",
+    "tts_model": "gemini-3.8-flash-tts",
+    "tts_voice": "Sulafat"
+  },
+  "approval_status": "pending",
+  "pages": [
+    {
+      "page_id": "p1",
+      "page_number": 1,
+      "source_page": 2,
+      "source_pages": [
+        2,
+        3
+      ],
+      "original_text": "كانت محطة القرية مزدحمة بالناس والحافلات المكدسة بالركاب. على الرصيف، انتظر عدد أكبر من الركاب. كان السائقون ينادون على مقاصدهم.\nسمعت أحد المنادين يصرخ: “المدينة! المدينة! متجهين الي الغرب!” هذه كانت الحافلة التي احتاجها.",
+      "easy_read_text": "الناس يقفون في محطة القرية.\nالحافلات تحمل ركابًا كثيرين.\nركاب آخرون ينتظرون على الرصيف.\nالسائقون ينادون على الأماكن.\nالصبي يسمع مناديًا.\nالمنادي يصرخ: \"المدينة! إلى الغرب!\".\nالصبي يحتاج هذه الحافلة.",
+      "easy_read_tashkeel": "النَّاسُ يَقِفُونَ فِي مَحَطَّةِ الْقَرْيَةِ.\nالْحَافِلَاتُ تَحْمِلُ رُكَّابًا كَثِيرِينَ.\nرُكَّابٌ آخَرُونَ يَنْتَظِرُونَ عَلَى الرَّصِيفِ.\nالسَّائِقُونَ يُنَادُونَ عَلَى الْأَمَاكِنِ.\nالصَّبِيُّ يَسْمَعُ مُنَادِيًا.\nالْمُنَادِي يَصْرُخُ: \"الْمَدِينَةُ! إِلَى الْغَرْبِ!\".\nالصَّبِيُّ يَحْتَاجُ هَذِهِ الْحَافِلَةَ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "original_src": "images/to-the-city/original/p1.jpg",
+        "src": "images/to-the-city/p1.jpg",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The text on the buses has been successfully removed, the background clutter was simplified for easy reading, and the core scene and characters remain consistent.",
+        "alt": "يسير الصبي بحقيبة ظهره نحو الحافلة الكبيرة وسط زحام المسافرين."
+      },
+      "symbols": [
+        {
+          "term": "الحافلات",
+          "name": "حافلة",
+          "src": "symbols/2262.png",
+          "arasaac_id": 2262,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "Buses"
+        },
+        {
+          "term": "الصبي",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "The boy"
+        },
+        {
+          "term": "قرية",
+          "name": "قرية",
+          "src": "symbols/2823.png",
+          "arasaac_id": 2823,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "village"
+        }
+      ],
+      "questions": [
+        {
+          "question": "أين يقف الناس؟",
+          "options": [
+            "في المدرسة",
+            "في محطة القرية"
+          ],
+          "correct_answer": 1,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ],
+      "en": {
+        "easy_read_text": "People stand at the village station.\nBuses carry many passengers.\nOther passengers wait on the platform.\nDrivers call out the places.\nThe boy hears a caller.\nThe caller shouts: \"The city! To the west!\".\nThe boy needs this bus.",
+        "image_alt": "The boy walks with his backpack toward the big bus among many travelers.",
+        "questions": [
+          {
+            "question": "Where do people stand?",
+            "options": [
+              "At the school",
+              "At the village station"
+            ],
+            "correct_answer": 1,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "audio": {
+        "ar": "audio/to-the-city/p1-ar.mp3",
+        "en": "audio/to-the-city/p1-en.mp3"
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
+    },
+    {
+      "page_id": "p2",
+      "page_number": 2,
+      "source_page": 4,
+      "source_pages": [
+        4,
+        5
+      ],
+      "original_text": "كانت الحافلة قد اشرفت على الاكتمال ولا تزال الركاب تدافع للصعود اليها. بعض الركاب تركوا أمتعتهم في المكان المخصص لها بباطن الحافلة بينما اكتفي البعض الأخر بوضعها على الأرفف بالداخل.\nامضي الركاب يبحثون عن مقاعد خالية وسط الزحام، وهم ممسكين بتذاكرهم. وظلت الأمهات تداعب صغارها طوال الرحلة الطويلة.",
+      "easy_read_text": "الحافلة تمتلئ بالركاب.\nالركاب يتدافعون للصعود إلى الحافلة.\nبعض الركاب يضعون الحقائب أسفل الحافلة.\nبعض الركاب يضعون الحقائب على الرفوف.\nالركاب يمسكون التذاكر في أيديهم.\nالركاب يبحثون عن مقاعد خالية.\nالأمهات تلاعب الأطفال الصغار.\nالرحلة طويلة.",
+      "easy_read_tashkeel": "الْحَافِلَةُ تَمْتَلِئُ بِالرُّكَّابِ.\nالرُّكَّابُ يَتَدَافَعُونَ لِلصُّعُودِ إِلَى الْحَافِلَةِ.\nبَعْضُ الرُّكَّابِ يَضَعُونَ الْحَقَائِبَ أَسْفَلَ الْحَافِلَةِ.\nبَعْضُ الرُّكَّابِ يَضَعُونَ الْحَقَائِبَ عَلَى الرُّفُوفِ.\nالرُّكَّابُ يُمْسِكُونَ التَّذَاكِرَ فِي أَيْدِيهِمْ.\nالرُّكَّابُ يَبْحَثُونَ عَنْ مَقَاعِدَ خَالِيَةٍ.\nالْأُمَّهَاتُ تُلاَعِبُ الْأَطْفَالَ الصِّغَارَ.\nالرِّحْلَةُ طَوِيلَةٌ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "original_src": "images/to-the-city/original/p2.jpg",
+        "src": "images/to-the-city/p2.jpg",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The text was removed from the bus sign, street vendors were simplified out for easy reading, and the core scene/characters remain consistent with no text remaining on the image.",
+        "alt": "يقف الصبي مع الركاب المشغولين بصعود الحافلة الصفراء وتحميل حقائبهم."
+      },
+      "symbols": [
+        {
+          "term": "الحافلة",
+          "name": "حافلة",
+          "src": "symbols/2262.png",
+          "arasaac_id": 2262,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "bus"
+        },
+        {
+          "term": "الحقائب",
+          "name": "حقيبة",
+          "src": "symbols/2284.png",
+          "arasaac_id": 2284,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "bags"
+        },
+        {
+          "term": "الأطفال",
+          "name": "أطفال",
+          "src": "symbols/6975.png",
+          "arasaac_id": 6975,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "children"
+        }
+      ],
+      "questions": [
+        {
+          "question": "ماذا يمسك الركاب في أيديهم؟",
+          "options": [
+            "الكتب",
+            "التذاكر"
+          ],
+          "correct_answer": 1,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ],
+      "en": {
+        "easy_read_text": "The bus fills with passengers.\nThe passengers push to get on the bus.\nSome passengers put the bags under the bus.\nSome passengers put the bags on the shelves.\nThe passengers hold tickets in their hands.\nThe passengers look for empty seats.\nThe mothers play with the little children.\nThe trip is long.",
+        "image_alt": "The boy stands with the busy passengers getting on the yellow bus and loading their bags.",
+        "questions": [
+          {
+            "question": "What do the passengers hold in their hands?",
+            "options": [
+              "Books",
+              "Tickets"
+            ],
+            "correct_answer": 1,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "audio": {
+        "ar": "audio/to-the-city/p2-ar.mp3",
+        "en": "audio/to-the-city/p2-en.mp3"
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
+    },
+    {
+      "page_id": "p3",
+      "page_number": 3,
+      "source_page": 6,
+      "source_pages": [
+        6,
+        7
+      ],
+      "original_text": "تقلصت انا بجانب أحد النوافذ. كان يجلس جانبي رجلاً يحتضن حقيبة خضراء. كان الرجل يرتدي خفاً ومعطفاً رثاً، و قد بدي عليه القلق.\nهمت بنظري خارج الحافلة وأدركت أنني أترك قريتي، المكان الذي نشأت فيه. كنت ذاهبا إلى المدينة الكبيرة.",
+      "easy_read_text": "الصبي يجلس بجانب النافذة.\nالرجل صاحب الحقيبة الخضراء يجلس بجانب الصبي.\nالرجل صاحب الحقيبة الخضراء يحضن حقيبة خضراء.\nالرجل صاحب الحقيبة الخضراء يرتدي خفا ومعطفا قديما.\nالرجل صاحب الحقيبة الخضراء يبدو قلقا.\nالصبي ينظر خارج الحافلة.\nالصبي يترك قريته.\nالصبي كبر في هذه القرية.\nالصبي يذهب إلى المدينة الكبيرة.",
+      "easy_read_tashkeel": "اَلصَّبِيُّ يَجْلِسُ بِجَانِبِ النَّافِذَةِ.\nاَلرَّجُلُ صَاحِبُ الْحَقِيبَةِ الْخَضْرَاءِ يَجْلِسُ بِجَانِبِ الصَّبِيِّ.\nاَلرَّجُلُ صَاحِبُ الْحَقِيبَةِ الْخَضْرَاءِ يَحْضُنُ حَقِيبَةً خَضْرَاءَ.\nاَلرَّجُلُ صَاحِبُ الْحَقِيبَةِ الْخَضْرَاءِ يَرْتَدِي خُفًّا وَمِعْطَفًا قَدِيمًا.\nاَلرَّجُلُ صَاحِبُ الْحَقِيبَةِ الْخَضْرَاءِ يَبْدُو قَلِقًا.\nاَلصَّبِيُّ يَنْظُرُ خَارِجَ الْحَافِلَةِ.\nاَلصَّبِيُّ يَتْرُكُ قَرْيَتَهُ.\nاَلصَّبِيُّ كَبُرَ فِي هَذِهِ الْقَرْيَةِ.\nاَلصَّبِيُّ يَذْهَبُ إِلَى الْمَدِينَةِ الْكَبِيرَةِ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "original_src": "images/to-the-city/original/p3.jpg",
+        "src": "images/to-the-city/p3.jpg",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The image accurately illustrates the scene and text, featuring the boy by the window beside the anxious man holding a green bag.",
+        "alt": "يجلس الصبي داخل الحافلة بجانب الرجل صاحب الحقيبة الخضراء وهو يحضن حقيبته بقلق."
+      },
+      "symbols": [
+        {
+          "term": "الصبي",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "The boy"
+        },
+        {
+          "term": "الحقيبة",
+          "name": "حقيبة",
+          "src": "symbols/2284.png",
+          "arasaac_id": 2284,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "bag"
+        },
+        {
+          "term": "الحافلة",
+          "name": "حافلة",
+          "src": "symbols/2262.png",
+          "arasaac_id": 2262,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "bus"
+        },
+        {
+          "term": "قرية",
+          "name": "قرية",
+          "src": "symbols/2823.png",
+          "arasaac_id": 2823,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "village"
+        }
+      ],
+      "questions": [
+        {
+          "question": "أين يجلس الصبي؟",
+          "options": [
+            "بجانب الباب",
+            "بجانب النافذة"
+          ],
+          "correct_answer": 1,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ],
+      "en": {
+        "easy_read_text": "The boy sits next to the window.\nThe man with the green bag sits next to the boy.\nThe man with the green bag hugs a green bag.\nThe man with the green bag wears slippers and an old coat.\nThe man with the green bag looks worried.\nThe boy looks outside the bus.\nThe boy leaves his village.\nThe boy grows up in this village.\nThe boy goes to the big city.",
+        "image_alt": "The boy sits inside the bus next to the man with the green bag who hugs his bag anxiously.",
+        "questions": [
+          {
+            "question": "Where does the boy sit?",
+            "options": [
+              "Next to the door",
+              "Next to the window"
+            ],
+            "correct_answer": 1,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "audio": {
+        "ar": "audio/to-the-city/p3-ar.mp3",
+        "en": "audio/to-the-city/p3-en.mp3"
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
+    },
+    {
+      "page_id": "p4",
+      "page_number": 4,
+      "source_page": 8,
+      "source_pages": [
+        8,
+        9
+      ],
+      "original_text": "اكتملت الحافلة وبات جميع الركاب جالسين في مقاعدهم. ظل الباعة الجائلين يسعون داخل الحافلة لبيع بضائعهم للركاب. كان كلاً منهم ينادي بما يعرض للبيع. كانت كلماتهم تضحكني.\nبعض الركاب اشتري مأكولات وامضوا يأكلونها، بينما فضل قيل منهم المشروبات. ومن لم يكن يملك نقود مثلي اكتفي بالمشاهدة.",
+      "easy_read_text": "الحافلة تمتلئ بالركاب.\nالركاب يجلسون في مقاعدهم.\nالباعة يمشون داخل الحافلة.\nالباعة ينادون لبيع البضائع.\nالصبي يضحك من كلام الباعة.\nبعض الركاب يشترون الطعام.\nبعض الركاب يأكلون الطعام.\nبعض الركاب يشترون المشروبات.\nالصبي لا يملك نقودًا.\nالصبي يشاهد فقط.",
+      "easy_read_tashkeel": "اَلْحَافِلَةُ تَمْتَلِئُ بِالرُّكَّابِ.\nاَلرُّكَّابُ يَجْلِسُونَ فِي مَقَاعِدِهِمْ.\nاَلْبَاعَةُ يَمْشُونَ دَاخِلَ الْحَافِلَةِ.\nاَلْبَاعَةُ يُنَادُونَ لِبَيْعِ الْبَضَائِعِ.\nاَلصَّبِيُّ يَضْحَكُ مِنْ كَلَامِ الْبَاعَةِ.\nبَعْضُ الرُّكَّابِ يَشْتَرُونَ الطَّعَامَ.\nبَعْضُ الرُّكَّابِ يَأْكُلُونَ الطَّعَامَ.\nبَعْضُ الرُّكَّابِ يَشْتَرُونَ الْمَشْرُوبَاتِ.\nاَلصَّبِيُّ لَا يَمْلِكُ نُقُودًا.\nاَلصَّبِيُّ يُشَاهِدُ فَقَطْ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "original_src": "images/to-the-city/original/p4.jpg",
+        "src": "images/to-the-city/original/p4.jpg",
+        "adapted": false,
+        "image_check": "FLAGGED",
+        "image_feedback": "Background passengers were removed, leaving most seats empty, which contradicts the text describing a crowded bus filled with passengers. | Human decision: the original picture is used (it shows the full bus).",
+        "alt": "يتجول الباعة بين ركاب الحافلة المزدحمة وينادون بفرح لبيع الأطعمة والمشروبات."
+      },
+      "symbols": [
+        {
+          "term": "الحافلة",
+          "name": "حافلة",
+          "src": "symbols/2262.png",
+          "arasaac_id": 2262,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "bus"
+        },
+        {
+          "term": "الصبي",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "boy"
+        },
+        {
+          "term": "الطعام",
+          "name": "طعام",
+          "src": "symbols/4610.png",
+          "arasaac_id": 4610,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "food"
+        },
+        {
+          "term": "نقود",
+          "name": "نقود",
+          "src": "symbols/4630.png",
+          "arasaac_id": 4630,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "money"
+        }
+      ],
+      "questions": [
+        {
+          "question": "أين يجلس الركاب؟",
+          "options": [
+            "في الشارع",
+            "في مقاعدهم"
+          ],
+          "correct_answer": 1,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ],
+      "en": {
+        "easy_read_text": "The bus fills with passengers.\nThe passengers sit in their seats.\nThe sellers walk inside the bus.\nThe sellers shout to sell goods.\nThe boy laughs at the sellers' words.\nSome passengers buy food.\nSome passengers eat food.\nSome passengers buy drinks.\nThe boy has no money.\nThe boy only watches.",
+        "image_alt": "Sellers walk among the passengers on the busy bus and call out happily to sell food and drinks.",
+        "questions": [
+          {
+            "question": "Where do the passengers sit?",
+            "options": [
+              "In the street",
+              "In their seats"
+            ],
+            "correct_answer": 1,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "audio": {
+        "ar": "audio/to-the-city/p4-ar.mp3",
+        "en": "audio/to-the-city/p4-en.mp3"
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
+    },
+    {
+      "page_id": "p5",
+      "page_number": 5,
+      "source_page": 10,
+      "source_pages": [
+        10,
+        11
+      ],
+      "original_text": "قاطع صفير الحافلة كل هذه الأحداث ليشير أننا جاهزين للتحرك. صار السائق يصرخ في الباعة الجائلين ليتركوا الحافلة.\nتسارع الباعة الجائلين خارج الحافلة. بعضهم أعاد باقي النقود للركاب، وبعضهم قام بمحاولة أخيرة لبيع المزيد من الأغراض.",
+      "easy_read_text": "الحافلة تطلق صفارتها.\nالصفارة تعني أن الحافلة تستعد للتحرك.\nالسائق يصرخ في الباعة الجائلين.\nالسائق يطلب من الباعة الجائلين الخروج.\nالباعة الجائلون يسرعون بالخروج من الحافلة.\nبعض الباعة الجائلين يعيدون باقي النقود للركاب.\nبعض الباعة الجائلين يحاولون بيع المزيد من البضائع.",
+      "easy_read_tashkeel": "اَلْحَافِلَةُ تُطْلِقُ صَفَّارَتَهَا.\nاَلصَّفَّارَةُ تَعْنِي أَنَّ الْحَافِلَةَ تَسْتَعِدُّ لِلتَّحَرُّكِ.\nاَلسَّائِقُ يَصْرُخُ فِي الْبَاعَةِ الْجَائِلِينَ.\nاَلسَّائِقُ يَطْلُبُ مِنَ الْبَاعَةِ الْجَائِلِينَ الْخُرُوجَ.\nاَلْبَاعَةُ الْجَائِلُونَ يُسْرِعُونَ بِالْخُرُوجِ مِنَ الْحَافِلَةِ.\nبَعْضُ الْبَاعَةِ الْجَائِلِينَ يُعِيدُونَ بَاقِيَ النُّقُودِ لِلرُّكَّابِ.\nبَعْضُ الْبَاعَةِ الْجَائِلِينَ يُحَاوِلُونَ بَيْعَ الْمَزِيدِ مِنَ الْبَضَائِعِ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "original_src": "images/to-the-city/original/p5.jpg",
+        "src": "images/to-the-city/p5.jpg",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The text at the top of the bus and on the luggage rack was successfully removed without altering the characters or event.",
+        "alt": "يصرخ رجل يرتدي قبعة بنفسجية والسائق بغضب داخل الحافلة أمام الركاب."
+      },
+      "symbols": [
+        {
+          "term": "الحافلة",
+          "name": "حافلة",
+          "src": "symbols/2262.png",
+          "arasaac_id": 2262,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "bus"
+        },
+        {
+          "term": "السائق",
+          "name": "سائق",
+          "src": "symbols/3019.png",
+          "arasaac_id": 3019,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "driver"
+        },
+        {
+          "term": "النقود",
+          "name": "نقود",
+          "src": "symbols/4630.png",
+          "arasaac_id": 4630,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "money"
+        }
+      ],
+      "questions": [
+        {
+          "question": "من يصرخ في الباعة الجائلين؟",
+          "options": [
+            "السائق",
+            "الطفل"
+          ],
+          "correct_answer": 0,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ],
+      "en": {
+        "easy_read_text": "The bus blows its horn.\nThe horn means the bus gets ready to move.\nThe driver shouts at the sellers.\nThe driver asks the sellers to get off.\nThe sellers hurry to get off the bus.\nSome sellers give the rest of the money back to the passengers.\nSome sellers try to sell more goods.",
+        "image_alt": "A man wearing a purple hat and the driver shout angrily inside the bus in front of the passengers.",
+        "questions": [
+          {
+            "question": "Who shouts at the sellers?",
+            "options": [
+              "The driver",
+              "The child"
+            ],
+            "correct_answer": 0,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "audio": {
+        "ar": "audio/to-the-city/p5-ar.mp3",
+        "en": "audio/to-the-city/p5-en.mp3"
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
+    },
+    {
+      "page_id": "p6",
+      "page_number": 6,
+      "source_page": 12,
+      "source_pages": [
+        12,
+        13
+      ],
+      "original_text": "انطلقت الحافلة ونظرت أنا خارج النافذة. همت في إن كنت سأعود إلى قريتي يوما ما.\nبینما الحافلة قطعت طريقها نحو المدينة، أصبح المناخ حار جداً.\nأغمضت عيناي وأنا آمل أن أنام.",
+      "easy_read_text": "الحافلة تتحرك.\nالصبي ينظر من النافذة.\nالصبي يفكر في قريته.\nالصبي يتساءل هل يعود إلى القرية.\nالحافلة تسير إلى المدينة.\nالجو يصبح حاراً جداً.\nالصبي يغمض عينيه.\nالصبي يريد أن ينام.",
+      "easy_read_tashkeel": "اَلْحَافِلَةُ تَتَحَرَّكُ.\nاَلصَّبِيُّ يَنْظُرُ مِنَ النَّافِذَةِ.\nاَلصَّبِيُّ يُفَكِّرُ فِي قَرْيَتِهِ.\nاَلصَّبِيُّ يَتَسَاءَلُ هَلْ يَعُودُ إِلَى الْقَرْيَةِ.\nاَلْحَافِلَةُ تَسِيرُ إِلَى الْمَدِينَةِ.\nاَلْجَوُّ يُصْبِحُ حَارًّا جِدًّا.\nاَلصَّبِيُّ يُغْمِضُ عَيْنَيْهِ.\nاَلصَّبِيُّ يُرِيدُ أَنْ يَنَامَ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "original_src": "images/to-the-city/original/p6.jpg",
+        "src": "images/to-the-city/p6.jpg",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The edited image successfully cleans up distracting background tears and clutter while keeping the characters, event, and context intact.",
+        "alt": "ينام الصبي ممسكاً بحقيبته، بينما يمسح الرجل صاحب الحقيبة الخضراء عرقه."
+      },
+      "symbols": [
+        {
+          "term": "الحافلة",
+          "name": "حافلة",
+          "src": "symbols/2262.png",
+          "arasaac_id": 2262,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "bus"
+        },
+        {
+          "term": "الصبي",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "boy"
+        },
+        {
+          "term": "النافذة",
+          "name": "نافذة",
+          "src": "symbols/2611.png",
+          "arasaac_id": 2611,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "window"
+        },
+        {
+          "term": "قرية",
+          "name": "قرية",
+          "src": "symbols/2823.png",
+          "arasaac_id": 2823,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "village"
+        }
+      ],
+      "questions": [
+        {
+          "question": "إلى أين تسير الحافلة؟",
+          "options": [
+            "إلى المدينة",
+            "إلى البحر"
+          ],
+          "correct_answer": 0,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ],
+      "en": {
+        "easy_read_text": "The bus moves.\nThe boy looks out the window.\nThe boy thinks about his village.\nThe boy wonders if he returns to the village.\nThe bus goes to the city.\nThe weather becomes very hot.\nThe boy closes his eyes.\nThe boy wants to sleep.",
+        "image_alt": "The boy sleeps holding his bag while the man with the green bag wipes his sweat.",
+        "questions": [
+          {
+            "question": "Where does the bus go?",
+            "options": [
+              "To the city",
+              "To the sea"
+            ],
+            "correct_answer": 0,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "audio": {
+        "ar": "audio/to-the-city/p6-ar.mp3",
+        "en": "audio/to-the-city/p6-en.mp3"
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
+    },
+    {
+      "page_id": "p7",
+      "page_number": 7,
+      "source_page": 14,
+      "source_pages": [
+        14,
+        15
+      ],
+      "original_text": "ظل ذهني يجذبني للمنزل. هل ستكون أمي في أمان؟ هل ستجلب أرانبي مالا؟ هل سيتذكر اخي أن يسقي أشجاري؟\nفي الطريق تذكرت أين يقطن عمي في المدينة الكبيرة. ظللت اردده حتى خلدت للنوم.",
+      "easy_read_text": "الصبي يفكر في البيت.\nالصبي يتساءل: \"هل الأم في أمان؟\"\nالصبي يتساءل: \"هل تجلب الأرانب المال؟\"\nالصبي يتساءل: \"هل يسقي الأخ الأشجار؟\"\nالصبي يتذكر عنوان بيت العم في المدينة.\nالصبي يكرر العنوان.\nالصبي ينام.",
+      "easy_read_tashkeel": "اَلصَّبِيُّ يُفَكِّرُ فِي الْبَيْتِ.\nاَلصَّبِيُّ يَتَسَاءَلُ: \"هَلِ الْأُمُّ فِي أَمَانٍ؟\"\nاَلصَّبِيُّ يَتَسَاءَلُ: \"هَلْ تَجْلِبُ الْأَرَانِبُ الْمَالَ؟\"\nاَلصَّبِيُّ يَتَسَاءَلُ: \"هَلْ يَسْقِي الْأَخُ الْأَشْجَارَ؟\"\nاَلصَّبِيُّ يَتَذَكَّرُ عُنْوَانَ بَيْتِ الْعَمِّ فِي الْمَدِينَةِ.\nاَلصَّبِيُّ يُكَرِّرُ الْعُنْوَانَ.\nاَلصَّبِيُّ يَنَامُ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "original_src": "images/to-the-city/original/p7.jpg",
+        "src": "images/to-the-city/p7.jpg",
+        "adapted": true,
+        "image_check": "PASS",
+        "image_feedback": "The edited image successfully simplifies the background and removes the torn seat tear while keeping the characters and event consistent.",
+        "alt": "ينام الصبي والرجل صاحب الحقيبة الخضراء والمرأة على مقاعد الحافلة."
+      },
+      "symbols": [
+        {
+          "term": "الأرانب",
+          "name": "أرنب",
+          "src": "symbols/2351.png",
+          "arasaac_id": 2351,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "the rabbits"
+        },
+        {
+          "term": "الأشجار",
+          "name": "شجرة",
+          "src": "symbols/3057.png",
+          "arasaac_id": 3057,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "the trees"
+        },
+        {
+          "term": "البيت",
+          "name": "بيت",
+          "src": "symbols/2317.png",
+          "arasaac_id": 2317,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "home"
+        }
+      ],
+      "questions": [
+        {
+          "question": "ماذا يفعل الصبي في النهاية؟",
+          "options": [
+            "ينام",
+            "يلعب"
+          ],
+          "correct_answer": 0,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ],
+      "en": {
+        "easy_read_text": "The boy thinks about home.\nThe boy wonders: \"Is the mother safe?\"\nThe boy wonders: \"Do the rabbits bring money?\"\nThe boy wonders: \"Does the brother water the trees?\"\nThe boy remembers the address of the uncle's house in the city.\nThe boy repeats the address.\nThe boy sleeps.",
+        "image_alt": "The boy, the man with the green bag, and the woman sleep on the bus seats.",
+        "questions": [
+          {
+            "question": "What does the boy do at the end?",
+            "options": [
+              "Sleeps",
+              "Plays"
+            ],
+            "correct_answer": 0,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "audio": {
+        "ar": "audio/to-the-city/p7-ar.mp3",
+        "en": "audio/to-the-city/p7-en.mp3"
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
+    },
+    {
+      "page_id": "p8",
+      "page_number": 8,
+      "source_page": 16,
+      "source_pages": [
+        16,
+        17
+      ],
+      "original_text": "بعد تسع ساعات، استيقظت إلى قرع صاخب وصراخ المنادي على الركاب العائدين إلى القرية. انتزعت حقيبتي وأسرعت خارج الحافلة.\nكانت الحافلة تمتلئ بسرعة. قريبا ستشق طريقها عائدة إلي الشرق. بالنسبة إلي كان أهم شيء أن أبحث عن عمي.",
+      "easy_read_text": "الصبي يستيقظ بعد تسع ساعات.\nالمنادي يصرخ على الركاب العائدين.\nالصبي يأخذ الحقيبة.\nالصبي يخرج من الحافلة بسرعة.\nالحافلة تمتلئ بسرعة.\nالحافلة ترجع إلى الشرق.\nالصبي يبحث عن العم.",
+      "easy_read_tashkeel": "اَلصَّبِيُّ يَسْتَيْقِظُ بَعْدَ تِسْعِ سَاعَاتٍ.\nاَلْمُنَادِي يَصْرُخُ عَلَى الرُّكَّابِ الْعَائِدِينَ.\nاَلصَّبِيُّ يَأْخُذُ الْحَقِيبَةَ.\nاَلصَّبِيُّ يَخْرُجُ مِنَ الْحَافِلَةِ بِسُرْعَةٍ.\nاَلْحَافِلَةُ تَمْتَلِئُ بِسُرْعَةٍ.\nاَلْحَافِلَةُ تَرْجِعُ إِلَى الشَّرْقِ.\nاَلصَّبِيُّ يَبْحَثُ عَنِ الْعَمِّ.",
+      "meaning_check": {
+        "status": "PASS",
+        "attempts": 1,
+        "feedback": "",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "image": {
+        "original_src": "images/to-the-city/original/p8.jpg",
+        "src": "images/to-the-city/original/p8.jpg",
+        "adapted": false,
+        "image_check": "PASS",
+        "image_feedback": "The edited image simplifies the visual scene to focus on the main character carrying his bag while removing clutter and extra characters. | Human decision: the original picture is used (the edit removed the caller named in the text and the man on crutches).",
+        "alt": "يسير الصبي بين مقاعد الحافلة الحمراء وينظر حوله بقلق."
+      },
+      "symbols": [
+        {
+          "term": "الصبي",
+          "name": "ولد",
+          "src": "symbols/7176.png",
+          "arasaac_id": 7176,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "The boy"
+        },
+        {
+          "term": "الحقيبة",
+          "name": "حقيبة",
+          "src": "symbols/2284.png",
+          "arasaac_id": 2284,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "the bag"
+        },
+        {
+          "term": "الحافلة",
+          "name": "حافلة",
+          "src": "symbols/2262.png",
+          "arasaac_id": 2262,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "the bus"
+        },
+        {
+          "term": "العم",
+          "name": "عم",
+          "src": "symbols/30255.png",
+          "arasaac_id": 30255,
+          "source": "ARASAAC",
+          "attribution": "Pictograms author: Sergio Palao. Origin: ARASAAC (https://arasaac.org). License: CC BY-NC-SA. Owner: Government of Aragón (Spain).",
+          "term_en": "the uncle"
+        }
+      ],
+      "questions": [
+        {
+          "question": "ماذا يأخذ الصبي؟",
+          "options": [
+            "الحقيبة",
+            "الكتاب"
+          ],
+          "correct_answer": 0,
+          "feedback_correct": "إجابة رائعة!",
+          "feedback_incorrect": "هيا نحاول مرة أخرى!"
+        }
+      ],
+      "en": {
+        "easy_read_text": "The boy wakes up after nine hours.\nThe caller shouts to the returning passengers.\nThe boy takes the bag.\nThe boy leaves the bus quickly.\nThe bus fills up quickly.\nThe bus goes back to the east.\nThe boy looks for the uncle.",
+        "image_alt": "The boy walks between the seats of the red bus and looks around nervously.",
+        "questions": [
+          {
+            "question": "What does the boy take?",
+            "options": [
+              "The bag",
+              "The book"
+            ],
+            "correct_answer": 0,
+            "feedback_correct": "Great answer!",
+            "feedback_incorrect": "Let's try again!"
+          }
+        ],
+        "check": {
+          "status": "PASS",
+          "attempts": 1,
+          "feedback": "",
+          "model": "gemini-3.5-flash-lite"
+        }
+      },
+      "audio": {
+        "ar": "audio/to-the-city/p8-ar.mp3",
+        "en": "audio/to-the-city/p8-en.mp3"
+      },
+      "teacher_review": {
+        "status": "pending",
+        "edited_text": null,
+        "edited_text_en": null,
+        "comments": "",
+        "reviewed_at": null
+      }
+    }
+  ]
+}
