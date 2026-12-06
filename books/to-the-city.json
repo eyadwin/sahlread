@@ -78,7 +78,7 @@
     "tts_model": "gemini-3.8-flash-tts",
     "tts_voice": "Sulafat"
   },
-  "approval_status": "pending",
+  "approval_status": "approved",
   "pages": [
     {
       "page_id": "p1",
@@ -173,11 +173,11 @@
         "en": "audio/to-the-city/p1-en.mp3"
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-06T11:10:23.745Z"
       }
     },
     {
@@ -273,11 +273,11 @@
         "en": "audio/to-the-city/p2-en.mp3"
       },
       "teacher_review": {
-        "status": "pending",
-        "edited_text": null,
+        "status": "approved",
+        "edited_text": "الْحَافِلَةُ تَمْتَلِئُ بِالرُّكَّابِ.\nالرُّكَّابُ يَتَدَافَعُونَ لِلصُّعُودِ إِلَى الْحَافِلَةِ.\nبَعْضُ الرُّكَّابِ يَضَعُونَ الْحَقَائِبَ أَسْفَلَ الْحَافِلَةِ.\nبَعْضُ الرُّكَّابِ يَضَعُونَ الْحَقَائِبَ عَلَى الرُّفُوفِ.\nالرُّكَّابُ يُمْسِكُونَ التَّذَاكِرَ فِي أَيْدِيهِمْ.\nالرُّكَّابُ يَبْحَثُونَ عَنْ مَقَاعِدَ خَالِيَةٍ.\nالْأُمَّهَاتُ يَلْعَبْنَ مَعَ الْأَطْفَالِ الصِّغَارِ.\nالرِّحْلَةُ طَوِيلَةٌ.",
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-06T11:08:23.497Z"
       }
     },
     {
@@ -382,11 +382,11 @@
         "en": "audio/to-the-city/p3-en.mp3"
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-06T11:10:33.808Z"
       }
     },
     {
@@ -491,11 +491,11 @@
         "en": "audio/to-the-city/p4-en.mp3"
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
-        "comments": "",
-        "reviewed_at": null
+        "comments": "الصورة المعدّلة أظهرت حافلة فارغة، لذلك استخدمنا الصورة الأصلية لأنها تطابق النص.",
+        "reviewed_at": "2026-12-06T11:10:01.116Z"
       }
     },
     {
@@ -591,11 +591,11 @@
         "en": "audio/to-the-city/p5-en.mp3"
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-06T11:10:41.118Z"
       }
     },
     {
@@ -700,11 +700,11 @@
         "en": "audio/to-the-city/p6-en.mp3"
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-06T11:10:55.421Z"
       }
     },
     {
@@ -800,11 +800,11 @@
         "en": "audio/to-the-city/p7-en.mp3"
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-06T11:11:05.102Z"
       }
     },
     {
@@ -909,11 +909,11 @@
         "en": "audio/to-the-city/p8-en.mp3"
       },
       "teacher_review": {
-        "status": "pending",
+        "status": "approved",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": null
+        "reviewed_at": "2026-12-06T11:11:27.421Z"
       }
     }
   ]
