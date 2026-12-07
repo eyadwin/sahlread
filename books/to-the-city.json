@@ -26,7 +26,8 @@
     "license_url": "https://creativecommons.org/licenses/by/4.0/",
     "author": "Lesley Koyi, Ursula Nafula",
     "illustrator": "Brian Wambi",
-    "translator": "Maged Hassan"
+    "translator": "Maged Hassan",
+    "changes": "Text adapted to Easy-Read Arabic and English. Pictures redrawn by AI from the original illustrations by Brian Wambi."
   },
   "story_map": {
     "characters": [
@@ -71,14 +72,15 @@
     "check_model": "gemini-3.5-flash-lite",
     "image_check_model": "gemini-3.6-flash",
     "image_edit_model": "gemini-3.1-flash-image",
-    "generated_at": "2026-12-05T18:47:23.575917+00:00",
+    "generated_at": "2026-12-06T18:57:53.482201+00:00",
     "map_model": "gemini-3.6-flash",
     "translate_model": "gemini-3.6-flash",
     "en_check_model": "gemini-3.5-flash-lite",
     "tts_model": "gemini-3.8-flash-tts",
-    "tts_voice": "Sulafat"
+    "tts_voice": "Sulafat",
+    "picture_rules": "v2: 11 Easy-Read picture rules, 2D storybook style, character sheet"
   },
-  "approval_status": "approved",
+  "approval_status": "pending",
   "pages": [
     {
       "page_id": "p1",
@@ -102,8 +104,10 @@
         "src": "images/to-the-city/p1.jpg",
         "adapted": true,
         "image_check": "PASS",
-        "image_feedback": "The text on the buses has been successfully removed, the background clutter was simplified for easy reading, and the core scene and characters remain consistent.",
-        "alt": "يسير الصبي بحقيبة ظهره نحو الحافلة الكبيرة وسط زحام المسافرين."
+        "image_feedback": "Meets the Easy-Read picture rules.",
+        "rules_version": "v2",
+        "failed_rules": [],
+        "alt": "يقف الصبي بابتسامة أمام الحافلة الملونة بجانب السائق."
       },
       "symbols": [
         {
@@ -148,7 +152,7 @@
       ],
       "en": {
         "easy_read_text": "People stand at the village station.\nBuses carry many passengers.\nOther passengers wait on the platform.\nDrivers call out the places.\nThe boy hears a caller.\nThe caller shouts: \"The city! To the west!\".\nThe boy needs this bus.",
-        "image_alt": "The boy walks with his backpack toward the big bus among many travelers.",
+        "image_alt": "The boy stands smiling in front of the colorful bus next to the driver.",
         "questions": [
           {
             "question": "Where do people stand?",
@@ -173,11 +177,11 @@
         "en": "audio/to-the-city/p1-en.mp3"
       },
       "teacher_review": {
-        "status": "approved",
+        "status": "pending",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": "2026-12-06T11:10:23.745Z"
+        "reviewed_at": null
       }
     },
     {
@@ -202,8 +206,10 @@
         "src": "images/to-the-city/p2.jpg",
         "adapted": true,
         "image_check": "PASS",
-        "image_feedback": "The text was removed from the bus sign, street vendors were simplified out for easy reading, and the core scene/characters remain consistent with no text remaining on the image.",
-        "alt": "يقف الصبي مع الركاب المشغولين بصعود الحافلة الصفراء وتحميل حقائبهم."
+        "image_feedback": "Meets the Easy-Read picture rules.",
+        "rules_version": "v2",
+        "failed_rules": [],
+        "alt": "يقف الصبي مبتسماً أمام الحافلة الصفراء وبيده التذاكر بينما يستعد الركاب للصعود."
       },
       "symbols": [
         {
@@ -248,7 +254,7 @@
       ],
       "en": {
         "easy_read_text": "The bus fills with passengers.\nThe passengers push to get on the bus.\nSome passengers put the bags under the bus.\nSome passengers put the bags on the shelves.\nThe passengers hold tickets in their hands.\nThe passengers look for empty seats.\nThe mothers play with the little children.\nThe trip is long.",
-        "image_alt": "The boy stands with the busy passengers getting on the yellow bus and loading their bags.",
+        "image_alt": "A smiling boy holds tickets in front of the yellow bus as passengers get on.",
         "questions": [
           {
             "question": "What do the passengers hold in their hands?",
@@ -273,11 +279,11 @@
         "en": "audio/to-the-city/p2-en.mp3"
       },
       "teacher_review": {
-        "status": "approved",
-        "edited_text": "الْحَافِلَةُ تَمْتَلِئُ بِالرُّكَّابِ.\nالرُّكَّابُ يَتَدَافَعُونَ لِلصُّعُودِ إِلَى الْحَافِلَةِ.\nبَعْضُ الرُّكَّابِ يَضَعُونَ الْحَقَائِبَ أَسْفَلَ الْحَافِلَةِ.\nبَعْضُ الرُّكَّابِ يَضَعُونَ الْحَقَائِبَ عَلَى الرُّفُوفِ.\nالرُّكَّابُ يُمْسِكُونَ التَّذَاكِرَ فِي أَيْدِيهِمْ.\nالرُّكَّابُ يَبْحَثُونَ عَنْ مَقَاعِدَ خَالِيَةٍ.\nالْأُمَّهَاتُ يَلْعَبْنَ مَعَ الْأَطْفَالِ الصِّغَارِ.\nالرِّحْلَةُ طَوِيلَةٌ.",
+        "status": "pending",
+        "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": "2026-12-06T11:08:23.497Z"
+        "reviewed_at": null
       }
     },
     {
@@ -302,8 +308,10 @@
         "src": "images/to-the-city/p3.jpg",
         "adapted": true,
         "image_check": "PASS",
-        "image_feedback": "The image accurately illustrates the scene and text, featuring the boy by the window beside the anxious man holding a green bag.",
-        "alt": "يجلس الصبي داخل الحافلة بجانب الرجل صاحب الحقيبة الخضراء وهو يحضن حقيبته بقلق."
+        "image_feedback": "Meets the Easy-Read picture rules.",
+        "rules_version": "v2",
+        "failed_rules": [],
+        "alt": "يجلس الصبي في الحافلة بجانب الرجل صاحب الحقيبة الخضراء الذي يبدو قلقاً."
       },
       "symbols": [
         {
@@ -357,7 +365,7 @@
       ],
       "en": {
         "easy_read_text": "The boy sits next to the window.\nThe man with the green bag sits next to the boy.\nThe man with the green bag hugs a green bag.\nThe man with the green bag wears slippers and an old coat.\nThe man with the green bag looks worried.\nThe boy looks outside the bus.\nThe boy leaves his village.\nThe boy grows up in this village.\nThe boy goes to the big city.",
-        "image_alt": "The boy sits inside the bus next to the man with the green bag who hugs his bag anxiously.",
+        "image_alt": "The boy sits on the bus beside the man with the green bag, looking worried.",
         "questions": [
           {
             "question": "Where does the boy sit?",
@@ -382,11 +390,11 @@
         "en": "audio/to-the-city/p3-en.mp3"
       },
       "teacher_review": {
-        "status": "approved",
+        "status": "pending",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": "2026-12-06T11:10:33.808Z"
+        "reviewed_at": null
       }
     },
     {
@@ -408,11 +416,15 @@
       },
       "image": {
         "original_src": "images/to-the-city/original/p4.jpg",
-        "src": "images/to-the-city/original/p4.jpg",
-        "adapted": false,
+        "src": "images/to-the-city/p4.jpg",
+        "adapted": true,
         "image_check": "FLAGGED",
-        "image_feedback": "Background passengers were removed, leaving most seats empty, which contradicts the text describing a crowded bus filled with passengers. | Human decision: the original picture is used (it shows the full bus).",
-        "alt": "يتجول الباعة بين ركاب الحافلة المزدحمة وينادون بفرح لبيع الأطعمة والمشروبات."
+        "image_feedback": "The image only shows one seller (a woman), missing the male seller specified in the text ('vendors') and reviewer note. | Redrawn after human review: The SELLERS are NEW people: a woman and a man wearing aprons, carrying baskets o...",
+        "rules_version": "v2",
+        "failed_rules": [
+          "R1"
+        ],
+        "alt": "يجلس الصبي بجانب الرجل صاحب الحقيبة الخضراء داخل الحافلة وهو يضحك."
       },
       "symbols": [
         {
@@ -466,7 +478,7 @@
       ],
       "en": {
         "easy_read_text": "The bus fills with passengers.\nThe passengers sit in their seats.\nThe sellers walk inside the bus.\nThe sellers shout to sell goods.\nThe boy laughs at the sellers' words.\nSome passengers buy food.\nSome passengers eat food.\nSome passengers buy drinks.\nThe boy has no money.\nThe boy only watches.",
-        "image_alt": "Sellers walk among the passengers on the busy bus and call out happily to sell food and drinks.",
+        "image_alt": "The boy sits next to the man with the green bag inside the bus, laughing.",
         "questions": [
           {
             "question": "Where do the passengers sit?",
@@ -491,11 +503,11 @@
         "en": "audio/to-the-city/p4-en.mp3"
       },
       "teacher_review": {
-        "status": "approved",
+        "status": "pending",
         "edited_text": null,
         "edited_text_en": null,
-        "comments": "الصورة المعدّلة أظهرت حافلة فارغة، لذلك استخدمنا الصورة الأصلية لأنها تطابق النص.",
-        "reviewed_at": "2026-12-06T11:10:01.116Z"
+        "comments": "",
+        "reviewed_at": null
       }
     },
     {
@@ -520,8 +532,10 @@
         "src": "images/to-the-city/p5.jpg",
         "adapted": true,
         "image_check": "PASS",
-        "image_feedback": "The text at the top of the bus and on the luggage rack was successfully removed without altering the characters or event.",
-        "alt": "يصرخ رجل يرتدي قبعة بنفسجية والسائق بغضب داخل الحافلة أمام الركاب."
+        "image_feedback": "Meets the Easy-Read picture rules. | Redrawn after human review: The DRIVER is a NEW man sitting at the steering wheel. He turns around and calls...",
+        "rules_version": "v2",
+        "failed_rules": [],
+        "alt": "يصرخ سائق الحافلة بغضب، بينما يجلس الصبي والرجل صاحب الحقيبة الخضراء مبتسمين."
       },
       "symbols": [
         {
@@ -566,7 +580,7 @@
       ],
       "en": {
         "easy_read_text": "The bus blows its horn.\nThe horn means the bus gets ready to move.\nThe driver shouts at the sellers.\nThe driver asks the sellers to get off.\nThe sellers hurry to get off the bus.\nSome sellers give the rest of the money back to the passengers.\nSome sellers try to sell more goods.",
-        "image_alt": "A man wearing a purple hat and the driver shout angrily inside the bus in front of the passengers.",
+        "image_alt": "The driver shouts angrily while the boy and man with the green bag sit smiling.",
         "questions": [
           {
             "question": "Who shouts at the sellers?",
@@ -591,11 +605,11 @@
         "en": "audio/to-the-city/p5-en.mp3"
       },
       "teacher_review": {
-        "status": "approved",
+        "status": "pending",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": "2026-12-06T11:10:41.118Z"
+        "reviewed_at": null
       }
     },
     {
@@ -620,8 +634,10 @@
         "src": "images/to-the-city/p6.jpg",
         "adapted": true,
         "image_check": "PASS",
-        "image_feedback": "The edited image successfully cleans up distracting background tears and clutter while keeping the characters, event, and context intact.",
-        "alt": "ينام الصبي ممسكاً بحقيبته، بينما يمسح الرجل صاحب الحقيبة الخضراء عرقه."
+        "image_feedback": "Meets the Easy-Read picture rules.",
+        "rules_version": "v2",
+        "failed_rules": [],
+        "alt": "يجلس الصبي في الحافلة، بينما يقف الرجل صاحب الحقيبة الخضراء ويمسح عرقه متعباً."
       },
       "symbols": [
         {
@@ -675,7 +691,7 @@
       ],
       "en": {
         "easy_read_text": "The bus moves.\nThe boy looks out the window.\nThe boy thinks about his village.\nThe boy wonders if he returns to the village.\nThe bus goes to the city.\nThe weather becomes very hot.\nThe boy closes his eyes.\nThe boy wants to sleep.",
-        "image_alt": "The boy sleeps holding his bag while the man with the green bag wipes his sweat.",
+        "image_alt": "The boy sits in the bus while a man with a green bag wipes sweat.",
         "questions": [
           {
             "question": "Where does the bus go?",
@@ -700,11 +716,11 @@
         "en": "audio/to-the-city/p6-en.mp3"
       },
       "teacher_review": {
-        "status": "approved",
+        "status": "pending",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": "2026-12-06T11:10:55.421Z"
+        "reviewed_at": null
       }
     },
     {
@@ -729,8 +745,10 @@
         "src": "images/to-the-city/p7.jpg",
         "adapted": true,
         "image_check": "PASS",
-        "image_feedback": "The edited image successfully simplifies the background and removes the torn seat tear while keeping the characters and event consistent.",
-        "alt": "ينام الصبي والرجل صاحب الحقيبة الخضراء والمرأة على مقاعد الحافلة."
+        "image_feedback": "Meets the Easy-Read picture rules. | Redrawn after human review: the man must sit, not stand.",
+        "rules_version": "v2",
+        "failed_rules": [],
+        "alt": "ينام الصبي والرجل صاحب الحقيبة الخضراء بسلام على مقعد الحافلة."
       },
       "symbols": [
         {
@@ -775,7 +793,7 @@
       ],
       "en": {
         "easy_read_text": "The boy thinks about home.\nThe boy wonders: \"Is the mother safe?\"\nThe boy wonders: \"Do the rabbits bring money?\"\nThe boy wonders: \"Does the brother water the trees?\"\nThe boy remembers the address of the uncle's house in the city.\nThe boy repeats the address.\nThe boy sleeps.",
-        "image_alt": "The boy, the man with the green bag, and the woman sleep on the bus seats.",
+        "image_alt": "The boy and the man with the green bag sleep peacefully on the bus seat.",
         "questions": [
           {
             "question": "What does the boy do at the end?",
@@ -800,11 +818,11 @@
         "en": "audio/to-the-city/p7-en.mp3"
       },
       "teacher_review": {
-        "status": "approved",
+        "status": "pending",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": "2026-12-06T11:11:05.102Z"
+        "reviewed_at": null
       }
     },
     {
@@ -826,11 +844,13 @@
       },
       "image": {
         "original_src": "images/to-the-city/original/p8.jpg",
-        "src": "images/to-the-city/original/p8.jpg",
-        "adapted": false,
+        "src": "images/to-the-city/p8.jpg",
+        "adapted": true,
         "image_check": "PASS",
-        "image_feedback": "The edited image simplifies the visual scene to focus on the main character carrying his bag while removing clutter and extra characters. | Human decision: the original picture is used (the edit removed the caller named in the text and the man on crutches).",
-        "alt": "يسير الصبي بين مقاعد الحافلة الحمراء وينظر حوله بقلق."
+        "image_feedback": "Meets the Easy-Read picture rules.",
+        "rules_version": "v2",
+        "failed_rules": [],
+        "alt": "الصبي يأخذ حقيبة الظهر من مقعد الحافلة مبتسماً."
       },
       "symbols": [
         {
@@ -884,7 +904,7 @@
       ],
       "en": {
         "easy_read_text": "The boy wakes up after nine hours.\nThe caller shouts to the returning passengers.\nThe boy takes the bag.\nThe boy leaves the bus quickly.\nThe bus fills up quickly.\nThe bus goes back to the east.\nThe boy looks for the uncle.",
-        "image_alt": "The boy walks between the seats of the red bus and looks around nervously.",
+        "image_alt": "The boy takes the backpack from the bus seat, smiling.",
         "questions": [
           {
             "question": "What does the boy take?",
@@ -909,11 +929,11 @@
         "en": "audio/to-the-city/p8-en.mp3"
       },
       "teacher_review": {
-        "status": "approved",
+        "status": "pending",
         "edited_text": null,
         "edited_text_en": null,
         "comments": "",
-        "reviewed_at": "2026-12-06T11:11:27.421Z"
+        "reviewed_at": null
       }
     }
   ]
